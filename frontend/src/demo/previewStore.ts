@@ -43,7 +43,7 @@ function buildIso(daysAgo: number, timeStr: string): string {
 
 function buildEventsForScenario(
   scenarioName: string,
-  completedUpTo = PIPELINE_STAGES.length,
+  completedUpTo: number = PIPELINE_STAGES.length,
 ): RunEvent[] {
   const sc = HELIOS_SCENARIOS.find((s) => s.sample.name === scenarioName) ?? HELIOS_SCENARIOS[0];
   const ext = sc.extraction;
@@ -52,7 +52,7 @@ function buildEventsForScenario(
 
   for (let i = 0; i < Math.min(completedUpTo, PIPELINE_STAGES.length); i++) {
     const stage = PIPELINE_STAGES[i];
-    let summary = stage.what;
+    let summary: string = stage.what;
     let payload: Record<string, unknown> = {};
 
     if (stage.key === "ingest") {
@@ -302,7 +302,7 @@ export function getPreviewScenarioMeta(sampleName?: string | null) {
 
 export function getPreviewRuns(): RunSummary[] {
   return [...state.runs]
-    .sort((a, b) => (a.created_at < b.created_at ? 1 : -1))
+    .sort((a, b) => (a.run.created_at < b.run.created_at ? 1 : -1))
     .map((d) => ({
       ...d.run,
       rationale: d.decision?.rationale ?? d.run.rationale,
@@ -312,7 +312,7 @@ export function getPreviewRuns(): RunSummary[] {
 }
 
 export function getPreviewRun(id: string): RunDetail | null {
-  const found = state.runs.find((r) => r.id === id);
+  const found = state.runs.find((r) => r.run.id === id);
   return found ? clone(found) : null;
 }
 
@@ -380,7 +380,7 @@ export function startPreviewSampleRun(sampleName: string, customFileName?: strin
 
   let step = 1;
   const tick = () => {
-    const target = state.runs.find((r) => r.id === runId);
+    const target = state.runs.find((r) => r.run.id === runId);
     if (!target) return;
     step += 1;
     if (step < PIPELINE_STAGES.length) {
@@ -413,7 +413,7 @@ export function reviewPreviewRun(
   note: string,
   reviewer = "Elena Vance (AP Lead)",
 ): { run_id: string; final_decision: DecisionType; ledger_posted: boolean } {
-  const detail = state.runs.find((r) => r.id === runId);
+  const detail = state.runs.find((r) => r.run.id === runId);
   if (!detail) throw new Error("Run not found");
   const newDec: DecisionType = action === "approve" ? "APPROVED" : action === "reject" ? "REJECTED" : "INFO_REQUESTED";
   detail.run.reviewed = true;
@@ -542,7 +542,7 @@ export function simulatePreviewRun(
   runId: string,
   rulesOverrides?: Record<string, { params?: Record<string, string> }>,
 ): SimulationResult {
-  const detail = state.runs.find((r) => r.id === runId);
+  const detail = state.runs.find((r) => r.run.id === runId);
   if (!detail || !detail.decision) throw new Error("Run not found");
 
   const mergedParams = (ruleId: string, key: string): number => {
