@@ -28,7 +28,7 @@ import {
 } from "../demo/previewStore";
 
 const PASS_KEY = "invoiceiq.passphrase";
-const MODE_KEY = "meridian.ap.mode";
+const MODE_KEY = "invoiceiq.mode";
 
 export const getPass = (): string => sessionStorage.getItem(PASS_KEY) ?? "";
 export const setPass = (v: string): void => {
@@ -37,7 +37,7 @@ export const setPass = (v: string): void => {
 };
 
 // Track current active mode globally so all pages stay in sync
-let currentMode: DataMode = (localStorage.getItem(MODE_KEY) as DataMode | null) ?? "preview";
+let currentMode: DataMode = (localStorage.getItem(MODE_KEY) as DataMode | null) ?? "live";
 let backendAvailable: boolean | null = null;
 const modeListeners = new Set<() => void>();
 
@@ -89,7 +89,7 @@ async function rawFetch<T>(path: string, init?: RequestInit, timeoutMs = 6000): 
 export async function probeBackendHealth(): Promise<HealthStatus> {
   const prevAvail = backendAvailable;
   try {
-    const h = await rawFetch<Omit<HealthStatus, "mode">>("/api/health", undefined, 1600);
+    const h = await rawFetch<Omit<HealthStatus, "mode">>("/api/health", undefined, 5000);
     backendAvailable = true;
     if (prevAvail !== backendAvailable) modeListeners.forEach((fn) => fn());
     return { ...h, mode: "live" };
