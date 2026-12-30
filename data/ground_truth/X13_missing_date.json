@@ -1,0 +1,111 @@
+{
+ "name": "X13_missing_date",
+ "folder": "eval",
+ "title": "No invoice date",
+ "blurb": "Date is not printed anywhere.",
+ "pdf": "eval/X13_missing_date.pdf",
+ "scenario": "X13",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "b4fe1d34d9a69da46ca2c5c0d89cb0d39257c206022292fe418398e526018320",
+ "vendor_id": "V009",
+ "expected": {
+  "decision": "INFO_REQUESTED",
+  "reason_codes": [
+   "MISSING_FIELDS"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Tidewater Catering Co.",
+  "vendor_tax_id": "27-5530916",
+  "vendor_address": "22 Wharf Road, Baltimore, MD 21202",
+  "vendor_email_domain": "tidewater-catering.example",
+  "invoice_number": "TC-2290",
+  "invoice_date": null,
+  "due_date": null,
+  "currency": "USD",
+  "po_reference": "PO-5003",
+  "lines": [
+   {
+    "description": "Sandwich platters",
+    "quantity": "7",
+    "unit_price": "85.00",
+    "amount": "595.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "595.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "595.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "8270",
+   "bank_name": null
+  },
+  "payment_terms": null,
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Tidewater Catering Co.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "27-5530916",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@tidewater-catering.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "TC-2290",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-5003",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "595.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "595.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [
+   {
+    "field": "invoice_date",
+    "reason": "not present on the document"
+   }
+  ],
+  "notes": null
+ }
+}

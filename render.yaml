@@ -1,0 +1,26 @@
+# Render Blueprint: one Docker web service. Render sets $PORT itself. Do not set PORT here.
+# The free plan has no persistent disk: the database is rebuilt and seeded on every start (by design).
+services:
+  - type: web
+    name: invoiceiq
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: LLM_MODE            # replay = recorded answers only until someone unlocks the live model
+        value: replay
+      - key: AS_OF_DATE          # keeps the 2026 sample dates valid for the date rules
+        value: "2026-12-26"
+      - key: STAGE_PACE_MS       # pause before each stage so the live view is watchable
+        value: "350"
+      - key: MAX_UPLOAD_MB
+        value: "5"
+      - key: MAX_PAGES
+        value: "10"
+      - key: ACCESS_PASSPHRASE   # Render generates a random value. Read or change it under Environment.
+        generateValue: true
+      # Optional, add in the dashboard (Environment) if you want live reading of new documents:
+      #   LLM_API_KEY = your OpenRouter key

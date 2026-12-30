@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "746304639ce7c070d9b8f234c50e04119e5a769d16578ddae719f7d0d40a79f8",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Rejected, do not pay. Invoice INV-1042 from Cobalt IT Hardware Inc. was already processed (2026-11-18). Billed so far 7,350.00 plus this invoice 7,350.00 = 14,700.00, above the PO total of 7,350.00 USD, and nothing is left on the PO (remaining 0.00).\"}"
+}

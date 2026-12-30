@@ -1,0 +1,17 @@
+.git
+.kiro
+.env
+.venv
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+frontend/e2e
+frontend/playwright-report
+frontend/test-results
+data/uploads
+data/*.db
+docs
+backend/tests
+backend/config/overrides.yaml

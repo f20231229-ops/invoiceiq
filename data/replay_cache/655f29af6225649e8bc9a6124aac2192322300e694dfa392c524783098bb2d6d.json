@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "0a33a5cbe9a4a7da3923cddcb90334ee8889a0226d7af7b2c6a1dbf11e007f7c",
+ "provider": "openrouter",
+ "model": "particle-ai/particle-1:free",
+ "text": "{\"rationale\": \"The invoice is being held for more information because two critical fields are missing: the invoice number and the total. All other checks passed, including the approved vendor, bank account ending 8270, open PO-5002, and the invoice net of 2,640.00 USD matching the expected amount.\"}"
+}

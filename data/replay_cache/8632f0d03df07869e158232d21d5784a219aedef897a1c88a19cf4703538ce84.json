@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "b1a6db33134c36582164f4d8372ea93459587583ffc908986cce11e1c165fa8e",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Redwood Consulting Group LLC\",\"vendor_tax_id\":\"47-2095581\",\"vendor_address\":\"1200 Market Plaza, Suite 400, Denver, CO 80202\",\"vendor_email_domain\":\"redwoodcg.example\",\"invoice_number\":\"RCG-0455\",\"invoice_date\":\"2026-12-10\",\"due_date\":\"2027-01-09\",\"currency\":\"USD\",\"po_reference\":\"PO-2041\",\"lines\":[{\"description\":\"Phase 3: training and handover\",\"quantity\":1.0,\"unit_price\":9500.0,\"amount\":9500.0,\"tax_rate\":0.0}],\"subtotal\":9500.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":9500.0,\"bank\":{\"iban\":null,\"account_last4\":\"4384\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Redwood Consulting Group LLC\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"RCG-0455\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-12-10\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"9,500.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-2041\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[],\"notes\":null}"
+}

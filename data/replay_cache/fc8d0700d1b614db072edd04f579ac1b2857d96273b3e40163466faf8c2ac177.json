@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "b4fe1d34d9a69da46ca2c5c0d89cb0d39257c206022292fe418398e526018320",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"More information is needed from the vendor. Missing critical field(s): invoice date.\"}"
+}

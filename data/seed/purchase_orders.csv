@@ -1,0 +1,26 @@
+po_number,vendor_id,date,currency,total,status,description
+PO-1001,V001,2026-10-02,USD,4820.00,open,Q4 office consumables
+PO-1002,V005,2026-09-15,EUR,10000.00,open,Packaging supplies Q3
+PO-1003,V004,2026-07-01,EUR,9600.00,open,Platform subscription and onboarding
+PO-1004,V003,2026-09-05,GBP,8310.00,open,"Regional freight, autumn"
+PO-1005,V007,2026-08-20,GBP,10800.00,open,Autumn campaign creative
+PO-1006,V001,2026-06-12,USD,4620.00,open,Ergonomic furniture
+PO-1007,V008,2026-10-20,USD,3500.00,open,Peripherals refresh
+PO-2041,V006,2026-08-03,USD,30000.00,open,Process automation project
+PO-2042,V006,2026-10-10,USD,7500.00,open,Data quality audit
+PO-3010,V002,2026-06-20,USD,18000.00,open,"Q3 maintenance retainer, Acme Tower site"
+PO-3011,V002,2026-06-25,USD,16500.00,open,"Q3 maintenance retainer, Lakeside Plaza site"
+PO-3012,V002,2026-05-02,USD,4200.00,closed,Annual elevator inspection
+PO-4005,V008,2026-10-28,USD,7350.00,open,"Laptop order, finance team"
+PO-4006,V008,2026-03-11,USD,2560.00,closed,Network switches
+PO-5002,V009,2026-11-02,USD,2640.00,open,Leadership offsite catering
+PO-5003,V009,2026-09-09,USD,1440.00,open,Quarterly town hall catering
+PO-6001,V010,2026-11-05,GBP,5900.00,open,December container freight
+PO-6002,V010,2026-09-22,GBP,2920.00,open,Cross-dock handling
+PO-7001,V011,2026-08-14,USD,17700.00,open,Site clearance works
+PO-7002,V012,2026-10-06,USD,24800.00,open,"Temporary staffing, warehouse"
+PO-8001,V003,2026-11-12,GBP,5540.00,open,Warehouse relocation transport
+PO-8002,V004,2026-10-15,EUR,6000.00,open,Security audit and monitoring add-on
+PO-8003,V005,2026-07-30,EUR,5040.00,open,Pallets and racking
+PO-8004,V007,2026-05-18,GBP,810.00,cancelled,Trade show collateral
+PO-8005,V009,2026-04-04,USD,2750.00,closed,Spring client event catering

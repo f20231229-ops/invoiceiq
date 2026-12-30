@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "988c1b98bcdb39ffb747f299fb51d5d2576fd88e65978d415037792fdf6130d1",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. The invoice is in EUR but the PO is in USD.\"}"
+}

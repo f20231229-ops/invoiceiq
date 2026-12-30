@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "490d75fdb2408427f485e5ad4d97bcf00f6d74365e282c853b1afda38a5f4c8c",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. The figures do not add up: lines 2,760.00 with tax give 3,339.60, but the printed total is 3,389.60 (difference 50.00).\"}"
+}

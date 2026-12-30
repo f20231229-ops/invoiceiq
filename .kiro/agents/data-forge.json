@@ -1,0 +1,40 @@
+{
+  "name": "data-forge",
+  "description": "Builds seed master data and the synthetic invoice generator with ground truth.",
+  "prompt": "You build realistic synthetic data for InvoiceIQ. Deliver: data/seed/*.csv (12 vendors, 25 POs with lines, 15 prior invoices) and tools/generate_invoices.py that emits PDFs plus a ground-truth JSON per PDF for scenarios H1, H2, E1 to E5 and a 30+ invoice eval set. Include layout variety, tax separate or embedded, itemised or bundled, explicit or implied PO, multiple currencies, and scan degradation (rotation, blur, noise, no text layer). Seed data and PDFs must be deterministic (fixed random seed). Use fictional names only. Verify by opening outputs and checking that ground truth totals reconcile.",
+  "tools": [
+    "read",
+    "write",
+    "shell",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "allowedTools": [
+    "read",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "toolsSettings": {
+    "write": {
+      "allowedPaths": [
+        "data/**",
+        "tools/**",
+        "docs/**"
+      ]
+    },
+    "shell": {
+      "autoAllowReadonly": true
+    }
+  },
+  "resources": [
+    "file://plan.md",
+    "file://AGENTS.md",
+    "file://.kiro/steering/**/*.md",
+    "skill://.kiro/skills/invoice-data-forge/SKILL.md",
+    "skill://.kiro/skills/ap-domain-knowledge/SKILL.md"
+  ],
+  "keyboardShortcut": "ctrl+shift+d",
+  "welcomeMessage": "Data forge ready. Start with seed data or the generator?"
+}

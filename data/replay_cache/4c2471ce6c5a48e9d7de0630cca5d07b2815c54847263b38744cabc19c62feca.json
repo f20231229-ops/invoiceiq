@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "490d75fdb2408427f485e5ad4d97bcf00f6d74365e282c853b1afda38a5f4c8c",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "text": "{\"rationale\": \"The invoice needs review because the figures do not add up. The lines total 2,760.00 with tax giving 3,339.60, but the printed total is 3,389.60, a difference of 50.00, which is above the allowed 0.01. The vendor, PO-8003, bank account ending 1695, and amount tolerance checks all passed.\"}"
+}

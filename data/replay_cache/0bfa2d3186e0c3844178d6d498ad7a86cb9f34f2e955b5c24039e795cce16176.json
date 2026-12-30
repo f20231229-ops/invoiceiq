@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "8dacb2238cdb7877ee0aa573f8e3ecb19a77eb0c9854a12dab18be48c42e8bbe",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Looks like a resubmission of RCG-0398: same vendor, same total 3,000.00, 5 days apart, invoice number RCG-0398A is 1 edit(s) from RCG-0398.\"}"
+}

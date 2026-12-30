@@ -1,0 +1,13 @@
+id,name,tax_id,country,status,email_domain,bank_iban,bank_last4,tolerance_override,category,compliance_tag
+HV-101,Vanguard Polymer Sciences Inc.,84-2194032,US,approved,vanguard-polymers.example,,4419,,Direct Materials,ISO 10993 / 13485
+HV-102,Celtic Cleanroom Supplies Ltd.,IE3482910KH,IE,approved,celtic-cleanroom.example,IE00BOFI90001748291822,1822,,Consumables,ISO 13485
+HV-103,AlpenMetrology Calibration GmbH,CHE-419.820.114,CH,approved,alpen-metrology.example,CH0000762011623852957,2957,,Calibration,ISO/IEC 17025
+HV-104,BavariaSteril Validation GmbH,DE294018337,DE,approved,bavaria-steril.example,DE00500105175407324931,4931,auto_pct:0.02,Sterilization,ISO 11135 / 11137
+HV-105,NordicFreeze Biologics Logistics AB,SE556829104201,SE,approved,nordicfreeze.example,SE0050000000058398257466,7466,,Cold Chain,GDP / USP <659>
+HV-106,Beacon Precision Micro-PCB Inc.,04-7739201,US,approved,beacon-micropcb.example,,6084,,Electronics,IPC-A-610 Class 3
+HV-107,Atlantic MedFreight Partners Ltd.,GB882109443,GB,approved,atlantic-medfreight.example,GB00BARC20040155290814,0814,,Freight & Logistics,GDP / UDI Customs
+HV-108,Emerald Packaging Engineering Ltd.,IE6019482TH,IE,approved,emerald-pack.example,IE00AIBK93115212345678,5678,,Packaging,ISO 11607
+HV-109,Harborview Quality Advisory LLC,22-9104827,US,approved,harborview-qa.example,,7321,,QA & Regulatory,FDA QMSR / 13485
+HV-110,Helvetia Cryo-Containers AG,CHE-208.319.552,CH,approved,helvetia-cryo.example,CH0004835012345678009,8009,,Cold Chain,GDP Thermal Map
+HV-111,Ironclad Hazardous Disposal Inc.,61-4490812,US,blocked,ironclad-ehs.example,,9102,,Facilities & EHS,Expired EPA Permit
+HV-112,MetroTemp Cleanroom Staffing Inc.,45-8820194,US,on_hold,metrotemp-staff.example,,3358,,Staffing,Pending W-9 / COI

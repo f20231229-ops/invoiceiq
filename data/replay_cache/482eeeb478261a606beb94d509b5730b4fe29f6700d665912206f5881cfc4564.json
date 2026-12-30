@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "7f6db33f694e0a830b8bbe4d9e1a682826f10aaa3a2276db5a1187000edd0d60",
+ "provider": "openrouter",
+ "model": "gemini-2.5-flash",
+ "text": "{\"vendor_name\":\"Summit Building Maintenance Inc.\",\"vendor_tax_id\":\"52-7731048\",\"vendor_address\":\"88 Foundry Street, Columbus, OH 43215\",\"vendor_email_domain\":\"summitbm.example\",\"invoice_number\":\"SBM-4471\",\"invoice_date\":\"2026-10-05\",\"due_date\":\"2026-11-04\",\"currency\":\"USD\",\"po_reference\":null,\"lines\":[{\"description\":\"Re: Q3 maintenance retainer, Acme Tower site (Jul to Sep)\",\"quantity\":1,\"unit_price\":18000.00,\"amount\":18000.00,\"tax_rate\":0.0}],\"subtotal\":18000.00,\"tax_amount\":0.00,\"tax_inclusive\":false,\"total\":18000.00,\"bank\":{\"iban\":null,\"account_last4\":\"7954\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1,\"page\":1,\"text_span\":\"Summit Building Maintenance Inc.\"},\"invoice_number\":{\"confidence\":1,\"page\":1,\"text_span\":\"SBM-4471\"},\"invoice_date\":{\"confidence\":1,\"page\":1,\"text_span\":\"2026-10-05\"},\"currency\":{\"confidence\":1,\"page\":1,\"text_span\":\"Total USD\"},\"total\":{\"confidence\":1,\"page\":1,\"text_span\":\"18,000.00\"}},\"missing_fields\":[{\"field\":\"po_reference\",\"reason\":\"Not present on the invoice.\"}],\"notes\":null}"
+}

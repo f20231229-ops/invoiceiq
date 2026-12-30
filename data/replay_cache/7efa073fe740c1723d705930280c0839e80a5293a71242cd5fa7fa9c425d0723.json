@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "05d1b3f8700ef3cc6911d5b47ee0b5d4f8806727748f4ecaa5905570990f94fb",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Fernwood Temp Staffing Inc. is on hold in the vendor master.\"}"
+}

@@ -1,0 +1,116 @@
+{
+ "name": "H5_minimal_layout",
+ "folder": "happy",
+ "title": "H5 Minimal layout",
+ "blurb": "Sparse one-line layout, VAT 20% separate.",
+ "pdf": "happy/H5_minimal_layout.pdf",
+ "scenario": "H5",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "6f78ba0660ff8305758175fd197f3eefdb38f65a83d0803b7d22c528f142157b",
+ "vendor_id": "V007",
+ "expected": {
+  "decision": "APPROVED",
+  "reason_codes": []
+ },
+ "extraction": {
+  "vendor_name": "Lumen Marketing Studio Ltd",
+  "vendor_tax_id": "GB603118274",
+  "vendor_address": "14 Mill Lane, Manchester M1 4BT",
+  "vendor_email_domain": "lumen-studio.example",
+  "invoice_number": "LM-0112",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-01",
+  "currency": "GBP",
+  "po_reference": "PO-1005",
+  "lines": [
+   {
+    "description": "Social media assets pack",
+    "quantity": "1",
+    "unit_price": "2400.00",
+    "amount": "2400.00",
+    "tax_rate": "0.20"
+   }
+  ],
+  "subtotal": "2400.00",
+  "tax_amount": "480.00",
+  "tax_inclusive": false,
+  "total": "2880.00",
+  "bank": {
+   "iban": "GB00TEST58907496483913",
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Lumen Marketing Studio Ltd",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GB603118274",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@lumen-studio.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "LM-0112",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "02/12/2026",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "01/01/2027",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-1005",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GBP",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2,400.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "480.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2,880.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

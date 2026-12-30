@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "b1a6db33134c36582164f4d8372ea93459587583ffc908986cce11e1c165fa8e",
+ "provider": "openrouter",
+ "model": "particle-ai/particle-1:free",
+ "text": "{\"rationale\": \"This invoice needs review. The invoice net is 9,500.00 USD against an expected 8,000.00, a difference of 1,500.00 (18.75%), which is above the review limit of 400.00. Billed so far of 22,000.00 plus this invoice of 9,500.00 equals 31,500.00, above the PO total of 30,000.00 and over the remaining 8,000.00 by 1,500.00 (18.75%).\"}"
+}

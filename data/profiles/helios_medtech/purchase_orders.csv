@@ -1,0 +1,18 @@
+po_number,vendor_id,date,currency,total,status,description,category
+HPO-4101,HV-101,2026-11-04,USD,18400.00,open,"Medical-grade polycarbonate & silicone resin lot Q4",Direct Materials
+HPO-4102,HV-102,2026-11-12,EUR,6480.00,open,"Cleanroom ISO Class 6 pouches, gloves & wipes",Consumables
+HPO-4103,HV-103,2026-10-08,CHF,11200.00,open,"Annual ISO/IEC 17025 CMM & sensor calibration",Calibration
+HPO-4104,HV-104,2026-10-20,EUR,14500.00,open,"EtO sterilization validation & chamber cycles Q4",Sterilization
+HPO-4105,HV-105,2026-11-02,EUR,9800.00,open,"Cold-chain PCM shippers & refrigerated storage",Cold Chain
+HPO-4106,HV-106,2026-11-15,USD,22500.00,open,"Class III telemetry PCB assembly batch 14",Electronics
+HPO-4107,HV-107,2026-11-09,GBP,7600.00,open,"Air freight & customs brokerage, Galway to Boston",Freight & Logistics
+HPO-4108,HV-108,2026-10-26,EUR,8900.00,open,"Thermoformed sterile blister trays & Tyvek lids",Packaging
+HPO-4201,HV-109,2026-09-14,USD,36000.00,open,"FDA QMSR readiness & ISO 13485 mock audit program",QA & Regulatory
+HPO-4202,HV-109,2026-11-01,USD,9400.00,open,"CAPA process remediation workshop",QA & Regulatory
+HPO-4301,HV-110,2026-08-22,CHF,16200.00,open,"Cryogenic dewar requalification, Zurich hub",Cold Chain
+HPO-4302,HV-110,2026-08-29,CHF,15400.00,open,"Cryogenic dewar requalification, Basel annex",Cold Chain
+HPO-4401,HV-111,2026-09-30,USD,12800.00,open,"Solvent & biohazard waste hauling Q3",Facilities & EHS
+HPO-4402,HV-112,2026-10-18,USD,19200.00,open,"Temp cleanroom assembly technicians, 6 weeks",Staffing
+HPO-4501,HV-101,2026-06-15,USD,6200.00,closed,"Silicone gasket prototyping lot",Direct Materials
+HPO-4502,HV-107,2026-05-12,GBP,4150.00,closed,"Q2 trade show demo kit freight",Freight & Logistics
+HPO-4503,HV-102,2026-04-20,EUR,2300.00,cancelled,"Discontinued latex glove SKU",Consumables

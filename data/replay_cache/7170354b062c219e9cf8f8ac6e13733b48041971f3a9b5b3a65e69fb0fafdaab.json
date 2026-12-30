@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "05bd6c7f93eff6cdf7b821363cda32589ead8b9b0dac05c0897b828db667aba3",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Rejected, do not pay. Greystone Demolition Co. is blocked in the vendor master.\"}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "b4fe1d34d9a69da46ca2c5c0d89cb0d39257c206022292fe418398e526018320",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Tidewater Catering Co.\",\"vendor_tax_id\":\"27-5530916\",\"vendor_address\":\"22 Wharf Road, Baltimore, MD 21202\",\"vendor_email_domain\":\"tidewater-catering.example\",\"invoice_number\":\"TC-2290\",\"invoice_date\":null,\"due_date\":null,\"currency\":\"USD\",\"po_reference\":\"PO-5003\",\"lines\":[{\"description\":\"Sandwich platters\",\"quantity\":7.0,\"unit_price\":85.0,\"amount\":595.0,\"tax_rate\":0.0}],\"subtotal\":595.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":595.0,\"bank\":{\"iban\":null,\"account_last4\":\"8270\",\"bank_name\":null},\"payment_terms\":null,\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Tidewater Catering Co.\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"TC-2290\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"595.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-5003\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[{\"field\":\"invoice_date\",\"reason\":\"Not present in document\"},{\"field\":\"due_date\",\"reason\":\"Not present in document\"}],\"notes\":\"Document contains a polite request to the Accounts Payable team.\"}"
+}

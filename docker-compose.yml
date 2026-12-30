@@ -1,0 +1,21 @@
+# One container serves the UI and the API on http://localhost:8080.
+# LLM_MODE defaults to replay (recorded answers). Put LLM_MODE=live and LLM_API_KEY in .env to call the model.
+services:
+  invoiceiq:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: "8080"
+      LLM_MODE: ${LLM_MODE:-replay}
+      # fixed paths inside the image. They win over anything in .env
+      DATABASE_URL: sqlite:////app/var/invoiceiq.db
+      UPLOAD_DIR: /app/var/uploads
+      AS_OF_DATE: ${AS_OF_DATE:-2026-12-26}
+      STAGE_PACE_MS: ${STAGE_PACE_MS:-350}
+    ports:
+      - "8080:8080"
+    volumes:
+      # keep answers recorded from a live model across restarts (host user must be uid 1000)
+      - ./data/replay_cache:/app/data/replay_cache

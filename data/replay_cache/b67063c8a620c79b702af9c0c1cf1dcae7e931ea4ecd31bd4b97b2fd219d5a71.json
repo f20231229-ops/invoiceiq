@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "6f78ba0660ff8305758175fd197f3eefdb38f65a83d0803b7d22c528f142157b",
+ "provider": "openrouter",
+ "model": "openrouter/free",
+ "text": "{\"rationale\": \"The invoice decision is NEEDS_REVIEW. The extract stage could not finish because the model could not be reached: all models failed, with google/gemma-4-31b-it:free: HTTP 429 and openrouter/free: empty response.\"}"
+}

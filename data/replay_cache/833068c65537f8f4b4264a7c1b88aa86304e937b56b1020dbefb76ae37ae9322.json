@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "69d5e1b9781ba189f83f8265d9129c0e7f776b12634e48ec11b68a53ac018925",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Quantum Freight Partners Ltd\",\"vendor_tax_id\":\"GB719356048\",\"vendor_address\":\"Quay House, 3 Albert Dock, Liverpool L3 4AF\",\"vendor_email_domain\":\"quantum-freight.example\",\"invoice_number\":\"QF-7840\",\"invoice_date\":\"2026-12-07\",\"due_date\":\"2027-01-06\",\"currency\":\"GBP\",\"po_reference\":\"PO-6002\",\"lines\":[{\"description\":\"Cross-dock handling, per pallet\",\"quantity\":60.0,\"unit_price\":18.0,\"amount\":1080.0,\"tax_rate\":0.2},{\"description\":\"Storage, per pallet-week\",\"quantity\":40.0,\"unit_price\":9.5,\"amount\":380.0,\"tax_rate\":0.2}],\"subtotal\":1460.0,\"tax_amount\":292.0,\"tax_inclusive\":false,\"total\":1752.0,\"bank\":{\"iban\":\"GB00TEST28114898765094\",\"account_last4\":null,\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Quantum Freight Partners Ltd\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"QF-7840\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-12-07\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"1,752.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-6002\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"GBP\"}},\"missing_fields\":[],\"notes\":null}"
+}

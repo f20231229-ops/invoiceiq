@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "4f51d6a536a7f17f5762c687a9ade5fb594ab3ea12e0e5897d33a1a20f380852",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Rejected, do not pay. Zenith Widgets Ltd is not in the vendor master (best match score 0.39). No PO reference and the vendor is not known.\"}"
+}

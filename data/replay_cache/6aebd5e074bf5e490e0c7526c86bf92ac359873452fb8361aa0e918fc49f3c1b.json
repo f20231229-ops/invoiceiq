@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "746304639ce7c070d9b8f234c50e04119e5a769d16578ddae719f7d0d40a79f8",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Cobalt IT Hardware Inc.\",\"vendor_tax_id\":\"36-9184472\",\"vendor_address\":\"905 Technology Drive, Austin, TX 78701\",\"vendor_email_domain\":\"cobalt-hw.example\",\"invoice_number\":\"INV-1042\",\"invoice_date\":\"2026-11-22\",\"due_date\":\"2026-12-22\",\"currency\":\"USD\",\"po_reference\":\"PO-4005\",\"lines\":[{\"description\":\"Business laptop 14in\",\"quantity\":3.0,\"unit_price\":1850.0,\"amount\":5550.0,\"tax_rate\":null},{\"description\":\"USB-C dock\",\"quantity\":10.0,\"unit_price\":120.0,\"amount\":1200.0,\"tax_rate\":null},{\"description\":\"Extended warranty, 3 years\",\"quantity\":3.0,\"unit_price\":200.0,\"amount\":600.0,\"tax_rate\":null}],\"subtotal\":7350.0,\"tax_amount\":588.0,\"tax_inclusive\":false,\"total\":7938.0,\"bank\":{\"iban\":null,\"account_last4\":\"6749\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Cobalt IT Hardware Inc.\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"INV-1042\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-11-22\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"7,938.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-4005\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[],\"notes\":null}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "93dd2e7064e74cc4266e28d6d93b04ae3bbcc785e5192b7fbd43bbdbc0899632",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Orion Cloud Services GmbH\",\"vendor_tax_id\":\"DE318274650\",\"vendor_address\":\"Lindenallee 17, 80331 M\u00fcnchen\",\"vendor_email_domain\":\"orion-cloud.example\",\"invoice_number\":\"RE-2026-0433\",\"invoice_date\":\"2026-12-02\",\"due_date\":\"2027-01-01\",\"currency\":\"EUR\",\"po_reference\":\"PO-8002\",\"lines\":[{\"description\":\"Security audit\",\"quantity\":1,\"unit_price\":4200.0,\"amount\":4200.0,\"tax_rate\":0.19}],\"subtotal\":4200.0,\"tax_amount\":798.0,\"tax_inclusive\":false,\"total\":4998.0,\"bank\":{\"iban\":\"DE00963388573085595893\",\"account_last4\":null,\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1,\"page\":1,\"text_span\":\"Orion Cloud Services GmbH\"},\"invoice_number\":{\"confidence\":1,\"page\":1,\"text_span\":\"RE-2026-0433\"},\"invoice_date\":{\"confidence\":1,\"page\":1,\"text_span\":\"02/12/2026\"},\"total\":{\"confidence\":1,\"page\":1,\"text_span\":\"4.998,00\"},\"po_reference\":{\"confidence\":1,\"page\":1,\"text_span\":\"PO-8002\"},\"currency\":{\"confidence\":1,\"page\":1,\"text_span\":\"EUR\"}},\"missing_fields\":[],\"notes\":null}"
+}

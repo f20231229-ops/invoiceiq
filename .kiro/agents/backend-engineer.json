@@ -1,0 +1,47 @@
+{
+  "name": "backend-engineer",
+  "description": "FastAPI app, database, pipeline runner, SSE events, persistence, Docker.",
+  "prompt": "You build the InvoiceIQ backend skeleton: FastAPI routes, SQLModel tables, the pipeline runner that executes stages in order, isolates failures, emits RunEvents over SSE, and persists runs, decisions, and an append-only audit log. Stages from other agents plug in through a common interface run(ctx) -> StageResult. Provide stub stages first so the UI can be built in parallel. Include reset_demo support, config versioning, idempotent uploads (same file hash returns the earlier run), and docker-compose. Write pytest tests for the runner and API.",
+  "tools": [
+    "read",
+    "write",
+    "shell",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "allowedTools": [
+    "read",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "toolsSettings": {
+    "write": {
+      "allowedPaths": [
+        "backend/app/main.py",
+        "backend/app/models.py",
+        "backend/app/schemas.py",
+        "backend/app/pipeline/runner.py",
+        "backend/app/pipeline/ingest.py",
+        "backend/app/pipeline/persist.py",
+        "backend/tests/**",
+        "docker-compose.yml",
+        "backend/Dockerfile",
+        "tools/reset_demo.py"
+      ]
+    },
+    "shell": {
+      "autoAllowReadonly": true
+    }
+  },
+  "resources": [
+    "file://plan.md",
+    "file://AGENTS.md",
+    "file://.kiro/steering/**/*.md",
+    "skill://.kiro/skills/live-run-ui/SKILL.md",
+    "skill://.kiro/skills/eval-and-testing/SKILL.md"
+  ],
+  "keyboardShortcut": "ctrl+shift+b",
+  "welcomeMessage": "Backend engineer ready."
+}

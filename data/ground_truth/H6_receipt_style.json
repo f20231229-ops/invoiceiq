@@ -1,0 +1,123 @@
+{
+ "name": "H6_receipt_style",
+ "folder": "happy",
+ "title": "H6 Receipt style",
+ "blurb": "Narrow receipt layout, two itemised lines, bills the full remaining balance.",
+ "pdf": "happy/H6_receipt_style.pdf",
+ "scenario": "H6",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "69d5e1b9781ba189f83f8265d9129c0e7f776b12634e48ec11b68a53ac018925",
+ "vendor_id": "V010",
+ "expected": {
+  "decision": "APPROVED",
+  "reason_codes": []
+ },
+ "extraction": {
+  "vendor_name": "Quantum Freight Partners Ltd",
+  "vendor_tax_id": "GB719356048",
+  "vendor_address": "Quay House, 3 Albert Dock, Liverpool L3 4AF",
+  "vendor_email_domain": "quantum-freight.example",
+  "invoice_number": "QF-7840",
+  "invoice_date": "2026-12-07",
+  "due_date": "2027-01-06",
+  "currency": "GBP",
+  "po_reference": "PO-6002",
+  "lines": [
+   {
+    "description": "Cross-dock handling, per pallet",
+    "quantity": "60",
+    "unit_price": "18.00",
+    "amount": "1080.00",
+    "tax_rate": "0.20"
+   },
+   {
+    "description": "Storage, per pallet-week",
+    "quantity": "40",
+    "unit_price": "9.50",
+    "amount": "380.00",
+    "tax_rate": "0.20"
+   }
+  ],
+  "subtotal": "1460.00",
+  "tax_amount": "292.00",
+  "tax_inclusive": false,
+  "total": "1752.00",
+  "bank": {
+   "iban": "GB00TEST28114898765094",
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Quantum Freight Partners Ltd",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GB719356048",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@quantum-freight.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "QF-7840",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-07",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2027-01-06",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-6002",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GBP",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "1,460.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "292.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "1,752.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

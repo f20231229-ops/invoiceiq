@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "a86d406e7dcb7eeafd175fbee8a6d14df4fa1a4fc2623eeacfed5092675830f1",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "text": "{\"rationale\": \"The invoice was rejected. The exact file had already been processed in run f3b92202dbfc, vendor Apex Office Supplies LLC is not in the vendor master with a best match score of 0.86, and PO reference 2026101 does not exist. Other checks passed, including an invoice date 16 days old within the 180-day limit and a total difference of 0.00.\"}"
+}

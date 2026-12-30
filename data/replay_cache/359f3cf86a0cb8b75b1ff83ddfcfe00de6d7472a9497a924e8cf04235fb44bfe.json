@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "a961e73a73e18a5fd56d0d5ac5908c0642a9c7a05c15e2b58461bac72b967726",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "text": "{\"rationale\": \"The invoice needs review. The extract stage could not finish because the file '/app/var/uploads/2238d502d179.pdf' was not found. The rule required no errors, but the file was missing.\"}"
+}

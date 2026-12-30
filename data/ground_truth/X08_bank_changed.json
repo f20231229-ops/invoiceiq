@@ -1,0 +1,118 @@
+{
+ "name": "X08_bank_changed",
+ "folder": "eval",
+ "title": "Bank details changed",
+ "blurb": "IBAN differs from the vendor master. No injected text.",
+ "pdf": "eval/X08_bank_changed.pdf",
+ "scenario": "X08",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "bbf9f26064a7dd10de9ec469de672173d6936fb86748b75e785463901c302138",
+ "vendor_id": "V003",
+ "expected": {
+  "decision": "NEEDS_REVIEW",
+  "reason_codes": [
+   "BANK_CHANGE"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Kestrel Logistics Ltd",
+  "vendor_tax_id": "GB482910336",
+  "vendor_address": "Unit 6 Dock Road, Felixstowe IP11 3QR",
+  "vendor_email_domain": "kestrel-logistics.example",
+  "invoice_number": "KL-5650",
+  "invoice_date": "2026-12-05",
+  "due_date": "2027-01-04",
+  "currency": "GBP",
+  "po_reference": "PO-1004",
+  "lines": [
+   {
+    "description": "Customs handling",
+    "quantity": "6",
+    "unit_price": "145.00",
+    "amount": "870.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "870.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "870.00",
+  "bank": {
+   "iban": "GB00TEST99999999999999",
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Kestrel Logistics Ltd",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GB482910336",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@kestrel-logistics.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "KL-5650",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-05",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2027-01-04",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-1004",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GBP",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "870.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "870.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

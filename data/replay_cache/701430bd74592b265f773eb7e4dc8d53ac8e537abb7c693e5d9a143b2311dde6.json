@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "903811a8fcef0419b317e5ba079df8bc3a5a744f5eb1a965f4e048bede27c16d",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "text": "{\"rationale\": \"The invoice BL-2026-9901 from Brightline Office Supplies Inc. was approved. The vendor is approved, the bank account ending 5168 matches the vendor master, and PO-1001 is open. The invoice net is 4,820.00 USD, matching the expected 4,820.00 with a difference of 0.00, inside the automatic limit of 48.20, and the total billed is 4,820.00 within the PO total of 4,820.00 USD. The invoice date 2026-12-18 is 8 days old, within the 180-day limit, and all critical fields were read with confidence of at least 0.80 (lowest 0.99).\"}"
+}

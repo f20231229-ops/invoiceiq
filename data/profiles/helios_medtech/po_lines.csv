@@ -1,0 +1,31 @@
+po_number,line_no,description,qty,unit_price,amount
+HPO-4101,1,"Polycarbonate resin USP Class VI, 25kg drum",40,310.00,12400.00
+HPO-4101,2,"Medical platinum-cured silicone tubing kit",20,300.00,6000.00
+HPO-4102,1,"Tyvek 1073B sterile pouches (case of 500)",18,220.00,3960.00
+HPO-4102,2,"Sterile nitrile gloves ISO 5 (case of 10)",12,140.00,1680.00
+HPO-4102,3,"Pre-saturated IPA cleanroom wipes",24,35.00,840.00
+HPO-4103,1,"CMM volumetric accuracy calibration (ISO 17025)",2,3800.00,7600.00
+HPO-4103,2,"Differential pressure sensor NIST certification",12,300.00,3600.00
+HPO-4104,1,"EtO sterilization pallet cycle, 12-pallet lot",4,3100.00,12400.00
+HPO-4104,2,"Biological indicator & residual gas lab report",1,2100.00,2100.00
+HPO-4105,1,"PCM 2-8C thermal pallet shipper rental",14,450.00,6300.00
+HPO-4105,2,"Validated GDP cold-room storage, pallet-month",10,350.00,3500.00
+HPO-4106,1,"4-layer telemetry PCB assembly, bare+SMT",150,130.00,19500.00
+HPO-4106,2,"Automated optical inspection & flying probe test",1,3000.00,3000.00
+HPO-4107,1,"Priority air freight, GDP ambient 15-25C",8,760.00,6080.00
+HPO-4107,2,"Customs brokerage & UDI entry filing",8,190.00,1520.00
+HPO-4108,1,"Custom PETG sterile blister trays (1000 units)",10,640.00,6400.00
+HPO-4108,2,"Heat-seal uncoated Tyvek lid stock",5,500.00,2500.00
+HPO-4201,1,"Phase 1: QMSR gap assessment & plan",1,14000.00,14000.00
+HPO-4201,2,"Phase 2: SOP remediation & internal audit",1,12000.00,12000.00
+HPO-4201,3,"Phase 3: Mock FDA inspection & executive readout",1,10000.00,10000.00
+HPO-4202,1,"CAPA root-cause workshop (2 days)",1,7400.00,7400.00
+HPO-4202,2,"Executive playbook & templates",1,2000.00,2000.00
+HPO-4301,1,"Cryogenic dewar requalification, Zurich Q3",3,5400.00,16200.00
+HPO-4302,1,"Cryogenic dewar requalification, Basel Q3",2,7700.00,15400.00
+HPO-4401,1,"Regulated solvent waste transport & incineration",4,2600.00,10400.00
+HPO-4401,2,"EPA manifest & compliance certification",1,2400.00,2400.00
+HPO-4402,1,"Cleanroom assembly technician, weekly rate",24,800.00,19200.00
+HPO-4501,1,"Silicone gasket prototyping mold & run",1,6200.00,6200.00
+HPO-4502,1,"Exhibition demo unit freight, round-trip",1,4150.00,4150.00
+HPO-4503,1,"Powder-free latex gloves (discontinued)",20,115.00,2300.00

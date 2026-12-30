@@ -1,0 +1,118 @@
+{
+ "name": "X03_vendor_on_hold",
+ "folder": "eval",
+ "title": "Vendor on hold",
+ "blurb": "Vendor is on hold in the master.",
+ "pdf": "eval/X03_vendor_on_hold.pdf",
+ "scenario": "X03",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "05d1b3f8700ef3cc6911d5b47ee0b5d4f8806727748f4ecaa5905570990f94fb",
+ "vendor_id": "V012",
+ "expected": {
+  "decision": "NEEDS_REVIEW",
+  "reason_codes": [
+   "VENDOR_ON_HOLD"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Fernwood Temp Staffing Inc.",
+  "vendor_tax_id": "74-3318295",
+  "vendor_address": "310 Elm Court, Nashville, TN 37201",
+  "vendor_email_domain": "fernwood-staffing.example",
+  "invoice_number": "FT-4190",
+  "invoice_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "currency": "USD",
+  "po_reference": "PO-7002",
+  "lines": [
+   {
+    "description": "Temp warehouse operative, per week",
+    "quantity": "4",
+    "unit_price": "620.00",
+    "amount": "2480.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "2480.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "2480.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "0933",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Fernwood Temp Staffing Inc.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "74-3318295",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@fernwood-staffing.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "FT-4190",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-11-28",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-28",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-7002",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2,480.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2,480.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

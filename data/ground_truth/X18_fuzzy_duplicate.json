@@ -1,0 +1,118 @@
+{
+ "name": "X18_fuzzy_duplicate",
+ "folder": "eval",
+ "title": "Near-duplicate of RCG-0398",
+ "blurb": "Number RCG-0398A, same total, 5 days later.",
+ "pdf": "eval/X18_fuzzy_duplicate.pdf",
+ "scenario": "X18",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "8dacb2238cdb7877ee0aa573f8e3ecb19a77eb0c9854a12dab18be48c42e8bbe",
+ "vendor_id": "V006",
+ "expected": {
+  "decision": "NEEDS_REVIEW",
+  "reason_codes": [
+   "DUP_FUZZY"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Redwood Consulting Group LLC",
+  "vendor_tax_id": "47-2095581",
+  "vendor_address": "1200 Market Plaza, Suite 400, Denver, CO 80202",
+  "vendor_email_domain": "redwoodcg.example",
+  "invoice_number": "RCG-0398A",
+  "invoice_date": "2026-11-02",
+  "due_date": "2026-12-02",
+  "currency": "USD",
+  "po_reference": "PO-2042",
+  "lines": [
+   {
+    "description": "Audit fieldwork",
+    "quantity": "20",
+    "unit_price": "150.00",
+    "amount": "3000.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "3000.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "3000.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "4384",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Redwood Consulting Group LLC",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "47-2095581",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@redwoodcg.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "RCG-0398A",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-11-02",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-02",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-2042",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "3,000.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "3,000.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

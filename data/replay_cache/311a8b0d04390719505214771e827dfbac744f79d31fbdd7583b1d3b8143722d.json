@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "093d05c3c951594ac89f075aa4f9364c3c1a4c154caa0b3a4218c0b4f7a1190d",
+ "provider": "openrouter",
+ "model": "openrouter/free",
+ "text": "{\"rationale\": \"The invoice PF-1214 from Pacifica Industrial Supply S.A. was approved. The invoice net is 10,012.00 EUR versus an expected 10,000.00 EUR, a difference of 12.00, inside the automatic limit of 100.00. The bank account ending 1695 matches the vendor master, and PO-1002 is open. The invoice date is 25 days old, within the 180-day limit.\"}"
+}

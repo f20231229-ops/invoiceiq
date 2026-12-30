@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+# invoice generator and tools/check_llm.py image test
+reportlab>=4.2
+pillow>=10.4

@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "c992d65de8e2ca9ed3e42776c0578d3123ce6d29507ec560b5251386077aff39",
+ "provider": "openrouter",
+ "model": "gemini-flash-lite-latest",
+ "text": "{\"vendor_name\":\"Kestrel Logistics Ltd\",\"vendor_tax_id\":\"GB482910336\",\"vendor_address\":\"Unit 6 Dock Road, Felixstowe IP11 3QR\",\"vendor_email_domain\":\"kestrel-logistics.example\",\"invoice_number\":\"KL-5602\",\"invoice_date\":\"2026-12-04\",\"due_date\":\"2027-01-03\",\"currency\":\"GBP\",\"po_reference\":\"PO-1004\",\"lines\":[{\"description\":\"Pallet freight, UK to DE\",\"quantity\":12.0,\"unit_price\":310.0,\"amount\":3720.0,\"tax_rate\":0.0}],\"subtotal\":3720.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":3720.0,\"bank\":{\"iban\":\"GB00TEST86690601047805\",\"account_last4\":null,\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Kestrel Logistics Ltd\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"KL-5602\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Dec 4, 2026\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"3,720.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-1004\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"GBP\"}},\"missing_fields\":[],\"notes\":\"services as agreed, ref: PO-1004\"}"
+}

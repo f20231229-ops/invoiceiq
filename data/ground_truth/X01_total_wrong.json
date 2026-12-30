@@ -1,0 +1,118 @@
+{
+ "name": "X01_total_wrong",
+ "folder": "eval",
+ "title": "Printed total does not add up",
+ "blurb": "Total is 50.00 above subtotal plus tax.",
+ "pdf": "eval/X01_total_wrong.pdf",
+ "scenario": "X01",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "490d75fdb2408427f485e5ad4d97bcf00f6d74365e282c853b1afda38a5f4c8c",
+ "vendor_id": "V005",
+ "expected": {
+  "decision": "NEEDS_REVIEW",
+  "reason_codes": [
+   "MATH_MISMATCH"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Pacifica Industrial Supply S.A.",
+  "vendor_tax_id": "ESB48201937",
+  "vendor_address": "Calle del Puerto 52, 46001 Valencia",
+  "vendor_email_domain": "pacifica-supply.example",
+  "invoice_number": "PF-1230",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-01",
+  "currency": "EUR",
+  "po_reference": "PO-8003",
+  "lines": [
+   {
+    "description": "Euro pallet",
+    "quantity": "300",
+    "unit_price": "9.20",
+    "amount": "2760.00",
+    "tax_rate": "0.21"
+   }
+  ],
+  "subtotal": "2760.00",
+  "tax_amount": "579.60",
+  "tax_inclusive": false,
+  "total": "3389.60",
+  "bank": {
+   "iban": "ES0030251596884135371695",
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Pacifica Industrial Supply S.A.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "ESB48201937",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@pacifica-supply.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PF-1230",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "02/12/2026",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "01/01/2027",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-8003",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "EUR",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2.760,00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "579,60",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "3.389,60",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

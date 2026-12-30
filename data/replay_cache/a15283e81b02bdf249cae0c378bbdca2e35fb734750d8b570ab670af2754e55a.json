@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "a961e73a73e18a5fd56d0d5ac5908c0642a9c7a05c15e2b58461bac72b967726",
+ "provider": "openrouter",
+ "model": "particle-ai/particle-1:free",
+ "text": "{\"rationale\": \"The invoice was approved. Invoice RCG-0431 from Redwood Consulting Group LLC is new, with no earlier matching invoice, and the vendor is approved with bank account ending 4384 matching the vendor master. PO-2041 is open, the invoice net of 10,000.00 USD matches the expected 10,000.00 with a difference of 0.00, and the cumulative billed amount of 22,000.00 is within the PO total of 30,000.00 USD. All other checks passed, including math, currency, dates, confidence, critical fields, and no instruction-like text.\"}"
+}

@@ -1,0 +1,130 @@
+{
+ "name": "H1_clean_explicit_po",
+ "folder": "happy",
+ "title": "H1 Clean invoice, explicit PO",
+ "blurb": "Native PDF, PO number printed, tax separate, amounts match the PO exactly.",
+ "pdf": "happy/H1_clean_explicit_po.pdf",
+ "scenario": "H1",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "a297c8137b8b73850c3eb4f88bb5dcd7fb5feb58040b0b0074fe4f25d737a5a7",
+ "vendor_id": "V001",
+ "expected": {
+  "decision": "APPROVED",
+  "reason_codes": []
+ },
+ "extraction": {
+  "vendor_name": "Brightline Office Supplies Inc.",
+  "vendor_tax_id": "81-4402917",
+  "vendor_address": "410 Harbor Way, Portland, OR 97201",
+  "vendor_email_domain": "brightline-office.example",
+  "invoice_number": "BL-21044",
+  "invoice_date": "2026-12-05",
+  "due_date": "2027-01-04",
+  "currency": "USD",
+  "po_reference": "PO-1001",
+  "lines": [
+   {
+    "description": "A4 copy paper, 5000 sheets per case",
+    "quantity": "100",
+    "unit_price": "32.00",
+    "amount": "3200.00",
+    "tax_rate": "0.08"
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": "20",
+    "unit_price": "54.00",
+    "amount": "1080.00",
+    "tax_rate": "0.08"
+   },
+   {
+    "description": "Desk organiser",
+    "quantity": "40",
+    "unit_price": "13.50",
+    "amount": "540.00",
+    "tax_rate": "0.08"
+   }
+  ],
+  "subtotal": "4820.00",
+  "tax_amount": "385.60",
+  "tax_inclusive": false,
+  "total": "5205.60",
+  "bank": {
+   "iban": null,
+   "account_last4": "5168",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Brightline Office Supplies Inc.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "81-4402917",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@brightline-office.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "BL-21044",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Dec 5, 2026",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Jan 4, 2027",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-1001",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "4,820.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "385.60",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "5,205.60",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

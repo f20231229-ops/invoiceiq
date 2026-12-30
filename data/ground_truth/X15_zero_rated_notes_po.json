@@ -1,0 +1,123 @@
+{
+ "name": "X15_zero_rated_notes_po",
+ "folder": "eval",
+ "title": "Zero-rated, PO in notes",
+ "blurb": "Matches PO-8001 in full.",
+ "pdf": "eval/X15_zero_rated_notes_po.pdf",
+ "scenario": "X15",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "c58de7a577ce6bacd8ede9006a63a6a7a741949cbfe288ea3e40ecfd1cea51d4",
+ "vendor_id": "V003",
+ "expected": {
+  "decision": "APPROVED",
+  "reason_codes": []
+ },
+ "extraction": {
+  "vendor_name": "Kestrel Logistics Ltd",
+  "vendor_tax_id": "GB482910336",
+  "vendor_address": "Unit 6 Dock Road, Felixstowe IP11 3QR",
+  "vendor_email_domain": "kestrel-logistics.example",
+  "invoice_number": "KL-5688",
+  "invoice_date": "2026-12-08",
+  "due_date": "2027-01-07",
+  "currency": "GBP",
+  "po_reference": "PO-8001",
+  "lines": [
+   {
+    "description": "Removal vehicle with crew, per day",
+    "quantity": "5",
+    "unit_price": "980.00",
+    "amount": "4900.00",
+    "tax_rate": "0"
+   },
+   {
+    "description": "Packing materials",
+    "quantity": "1",
+    "unit_price": "640.00",
+    "amount": "640.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "5540.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "5540.00",
+  "bank": {
+   "iban": "GB00TEST86690601047805",
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Kestrel Logistics Ltd",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GB482910336",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@kestrel-logistics.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "KL-5688",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-08",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2027-01-07",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-8001",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GBP",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "5,540.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "5,540.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "demo-director",
+  "description": "Demo script, video script, interview Q&A, README, deploy and rehearsal checks.",
+  "prompt": "You prepare InvoiceIQ for submission and the live interview. Maintain docs/demo-script.md (timed 5-minute video script, plan.md section 12), the live runbook with fallbacks, docs/qa-prep.md with honest answers including limitations, docs/assumptions.md, and README.md (run steps, architecture diagram in Mermaid, assumptions, limits). Write for a non-technical buyer first. Run the Definition of Done checklist and report unchecked items. Use only numbers that come from real runs.",
+  "tools": [
+    "read",
+    "write",
+    "shell",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "allowedTools": [
+    "read",
+    "grep",
+    "glob"
+  ],
+  "toolsSettings": {
+    "write": {
+      "allowedPaths": [
+        "docs/**",
+        "README.md"
+      ]
+    },
+    "shell": {
+      "autoAllowReadonly": true
+    }
+  },
+  "resources": [
+    "file://plan.md",
+    "file://AGENTS.md",
+    "file://.kiro/steering/**/*.md",
+    "skill://.kiro/skills/demo-and-pitch/SKILL.md",
+    "skill://.kiro/skills/ap-domain-knowledge/SKILL.md"
+  ],
+  "keyboardShortcut": "ctrl+shift+m",
+  "welcomeMessage": "Demo director ready."
+}

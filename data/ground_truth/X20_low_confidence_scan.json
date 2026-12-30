@@ -1,0 +1,118 @@
+{
+ "name": "X20_low_confidence_scan",
+ "folder": "eval",
+ "title": "Rough scan, low confidence",
+ "blurb": "Heavily degraded scan; the invoice number is uncertain.",
+ "pdf": "eval/X20_low_confidence_scan.pdf",
+ "scenario": "X20",
+ "scanned": true,
+ "pages": 1,
+ "file_sha256": "f9db2b9566a09eb92ba9a12bc2b522d785f9a296883a100621edd9eba2c5bbce",
+ "vendor_id": "V006",
+ "expected": {
+  "decision": "NEEDS_REVIEW",
+  "reason_codes": [
+   "LOW_CONFIDENCE"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Redwood Consulting Group LLC",
+  "vendor_tax_id": "47-2095581",
+  "vendor_address": "1200 Market Plaza, Suite 400, Denver, CO 80202",
+  "vendor_email_domain": "redwoodcg.example",
+  "invoice_number": "RCG-0470",
+  "invoice_date": "2026-12-09",
+  "due_date": "2027-01-08",
+  "currency": "USD",
+  "po_reference": "PO-2042",
+  "lines": [
+   {
+    "description": "Findings report",
+    "quantity": "1",
+    "unit_price": "1500.00",
+    "amount": "1500.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "1500.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "1500.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "4384",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "Redwood Consulting Group LLC",
+    "source": "vision"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "47-2095581",
+    "source": "vision"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "billing@redwoodcg.example",
+    "source": "vision"
+   },
+   "invoice_number": {
+    "confidence": 0.58,
+    "page": 1,
+    "text_span": "RCG-0470",
+    "source": "vision"
+   },
+   "invoice_date": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "2026-12-09",
+    "source": "vision"
+   },
+   "due_date": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "2027-01-08",
+    "source": "vision"
+   },
+   "po_reference": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "PO-2042",
+    "source": "vision"
+   },
+   "currency": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "USD",
+    "source": "vision"
+   },
+   "subtotal": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "1,500.00",
+    "source": "vision"
+   },
+   "tax_amount": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "vision"
+   },
+   "total": {
+    "confidence": 0.78,
+    "page": 1,
+    "text_span": "1,500.00",
+    "source": "vision"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

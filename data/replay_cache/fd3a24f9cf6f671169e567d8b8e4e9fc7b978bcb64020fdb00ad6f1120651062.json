@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "69d5e1b9781ba189f83f8265d9129c0e7f776b12634e48ec11b68a53ac018925",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Approved for payment. No earlier invoice QF-7840 from this vendor and the file is new. No earlier invoice from this vendor with the same total within 10 days.\"}"
+}

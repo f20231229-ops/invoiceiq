@@ -1,0 +1,47 @@
+{
+  "name": "rules-engineer",
+  "description": "Vendor check, PO matching, rules engine, decision policy, grounded explanations and vendor email.",
+  "prompt": "You own InvoiceIQ's judgment. Implement vendor matching, PO matching (explicit lookup, implied scoring from vendor, amount, description, date window, always returning best candidate, score, and runner-up), one module per rule R01 to R15 in plan.md section 4, a YAML-driven decision policy with the precedence in plan.md section 3, the cumulative PO ledger, and the explain stage. Explanations come from the rule trace only; verify every number in generated text appears in the trace. Each rule returns {rule_id, status, observed, threshold, severity, message}. Write a passing and failing unit test per rule and a golden test per scenario.",
+  "tools": [
+    "read",
+    "write",
+    "shell",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "allowedTools": [
+    "read",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "toolsSettings": {
+    "write": {
+      "allowedPaths": [
+        "backend/app/rules/**",
+        "backend/app/matching/**",
+        "backend/app/pipeline/vendor_check.py",
+        "backend/app/pipeline/po_match.py",
+        "backend/app/pipeline/rules_engine.py",
+        "backend/app/pipeline/decide.py",
+        "backend/app/pipeline/explain.py",
+        "backend/config/**",
+        "backend/tests/**"
+      ]
+    },
+    "shell": {
+      "autoAllowReadonly": true
+    }
+  },
+  "resources": [
+    "file://plan.md",
+    "file://AGENTS.md",
+    "file://.kiro/steering/**/*.md",
+    "skill://.kiro/skills/rules-engine-design/SKILL.md",
+    "skill://.kiro/skills/ap-domain-knowledge/SKILL.md",
+    "skill://.kiro/skills/eval-and-testing/SKILL.md"
+  ],
+  "keyboardShortcut": "ctrl+shift+r",
+  "welcomeMessage": "Rules engineer ready."
+}

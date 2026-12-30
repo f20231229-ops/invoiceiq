@@ -1,0 +1,119 @@
+{
+ "name": "E1C_split_po_overrun",
+ "folder": "edge",
+ "title": "E1 split PO, invoice C",
+ "blurb": "Third invoice on PO-2041. 9,500.00 against 8,000.00 remaining: over the balance by 18.75%.",
+ "pdf": "edge/E1C_split_po_overrun.pdf",
+ "scenario": "E1C",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "b1a6db33134c36582164f4d8372ea93459587583ffc908986cce11e1c165fa8e",
+ "vendor_id": "V006",
+ "expected": {
+  "decision": "NEEDS_REVIEW",
+  "reason_codes": [
+   "AMOUNT_TOLERANCE",
+   "PO_OVER_BALANCE"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Redwood Consulting Group LLC",
+  "vendor_tax_id": "47-2095581",
+  "vendor_address": "1200 Market Plaza, Suite 400, Denver, CO 80202",
+  "vendor_email_domain": "redwoodcg.example",
+  "invoice_number": "RCG-0455",
+  "invoice_date": "2026-12-10",
+  "due_date": "2027-01-09",
+  "currency": "USD",
+  "po_reference": "PO-2041",
+  "lines": [
+   {
+    "description": "Phase 3: training and handover",
+    "quantity": "1",
+    "unit_price": "9500.00",
+    "amount": "9500.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "9500.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "9500.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "4384",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Redwood Consulting Group LLC",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "47-2095581",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@redwoodcg.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "RCG-0455",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-10",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2027-01-09",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-2041",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "9,500.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "9,500.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

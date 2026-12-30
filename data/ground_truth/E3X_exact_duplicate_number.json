@@ -1,0 +1,133 @@
+{
+ "name": "E3X_exact_duplicate_number",
+ "folder": "edge",
+ "title": "E3 variant, identical number",
+ "blurb": "Re-sent with the same invoice number as an approved invoice. Rejected outright.",
+ "pdf": "edge/E3X_exact_duplicate_number.pdf",
+ "scenario": "E3X",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "746304639ce7c070d9b8f234c50e04119e5a769d16578ddae719f7d0d40a79f8",
+ "vendor_id": "V008",
+ "expected": {
+  "decision": "REJECTED",
+  "reason_codes": [
+   "DUP_EXACT",
+   "PO_OVER_BALANCE"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Cobalt IT Hardware Inc.",
+  "vendor_tax_id": "36-9184472",
+  "vendor_address": "905 Technology Drive, Austin, TX 78701",
+  "vendor_email_domain": "cobalt-hw.example",
+  "invoice_number": "INV-1042",
+  "invoice_date": "2026-11-22",
+  "due_date": "2026-12-22",
+  "currency": "USD",
+  "po_reference": "PO-4005",
+  "lines": [
+   {
+    "description": "Business laptop 14in",
+    "quantity": "3",
+    "unit_price": "1850.00",
+    "amount": "5550.00",
+    "tax_rate": "0.08"
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": "10",
+    "unit_price": "120.00",
+    "amount": "1200.00",
+    "tax_rate": "0.08"
+   },
+   {
+    "description": "Extended warranty, 3 years",
+    "quantity": "3",
+    "unit_price": "200.00",
+    "amount": "600.00",
+    "tax_rate": "0.08"
+   }
+  ],
+  "subtotal": "7350.00",
+  "tax_amount": "588.00",
+  "tax_inclusive": false,
+  "total": "7938.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "6749",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Cobalt IT Hardware Inc.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "36-9184472",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@cobalt-hw.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "INV-1042",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-11-22",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-22",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-4005",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "7,350.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "588.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "7,938.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

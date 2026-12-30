@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "a297c8137b8b73850c3eb4f88bb5dcd7fb5feb58040b0b0074fe4f25d737a5a7",
+ "provider": "openrouter",
+ "model": "particle-ai/particle-1:free",
+ "text": "{\"rationale\": \"This invoice needs review because the extract stage could not finish. The process failed with FileNotFoundError: no such file: '/app/var/uploads/ff384eadfe0b.pdf'.\"}"
+}

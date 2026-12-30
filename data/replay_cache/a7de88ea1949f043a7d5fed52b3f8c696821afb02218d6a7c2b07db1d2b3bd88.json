@@ -1,0 +1,7 @@
+{
+ "task": "ping",
+ "file_hash": "check-vision",
+ "provider": "openrouter",
+ "model": "openrouter/free",
+ "text": "{\"invoice_number\": \"INV-7391\"}"
+}

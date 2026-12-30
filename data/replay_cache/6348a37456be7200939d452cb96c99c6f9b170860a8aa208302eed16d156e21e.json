@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "45c86d00126e100ce6cdbd7bbd374c7eee0fea0c3924f658b50c88b9c68e15c7",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Summit Building Maintenance Inc.\",\"vendor_tax_id\":\"52-7731048\",\"vendor_address\":\"88 Foundry Street, Columbus, OH 43215\",\"vendor_email_domain\":\"summitbm.example\",\"invoice_number\":\"SBM-4502\",\"invoice_date\":\"2026-12-01\",\"due_date\":\"2026-12-31\",\"currency\":\"USD\",\"po_reference\":\"PO-3012\",\"lines\":[{\"description\":\"Elevator inspection and certification\",\"quantity\":1.0,\"unit_price\":1400.0,\"amount\":1400.0,\"tax_rate\":0.0}],\"subtotal\":1400.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":1400.0,\"bank\":{\"iban\":null,\"account_last4\":\"7954\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Summit Building Maintenance Inc.\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"SBM-4502\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-12-01\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"1,400.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-3012\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[],\"notes\":null}"
+}

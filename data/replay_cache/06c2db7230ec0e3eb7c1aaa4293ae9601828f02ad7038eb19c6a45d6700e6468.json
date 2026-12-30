@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "6f78ba0660ff8305758175fd197f3eefdb38f65a83d0803b7d22c528f142157b",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Approved for payment. No earlier invoice LM-0112 from this vendor and the file is new. No earlier invoice from this vendor with the same total within 10 days.\"}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "a961e73a73e18a5fd56d0d5ac5908c0642a9c7a05c15e2b58461bac72b967726",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Redwood Consulting Group LLC\",\"vendor_tax_id\":\"47-2095581\",\"vendor_address\":\"1200 Market Plaza, Suite 400, Denver, CO 80202\",\"vendor_email_domain\":\"redwoodcg.example\",\"invoice_number\":\"RCG-0431\",\"invoice_date\":\"2026-11-20\",\"due_date\":\"2026-12-20\",\"currency\":\"USD\",\"po_reference\":\"PO-2041\",\"lines\":[{\"description\":\"Phase 2: implementation\",\"quantity\":1.0,\"unit_price\":10000.0,\"amount\":10000.0,\"tax_rate\":0.0}],\"subtotal\":10000.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":10000.0,\"bank\":{\"iban\":null,\"account_last4\":\"4384\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Redwood Consulting Group LLC\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"RCG-0431\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-11-20\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"10,000.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-2041\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[],\"notes\":null}"
+}

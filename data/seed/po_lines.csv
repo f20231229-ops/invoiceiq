@@ -1,0 +1,57 @@
+po_number,line_no,description,qty,unit_price,amount
+PO-1001,1,"A4 copy paper, 5000 sheets per case",100,32.00,3200.00
+PO-1001,2,"Toner cartridge, black",20,54.00,1080.00
+PO-1001,3,Desk organiser,40,13.50,540.00
+PO-1002,1,Corrugated shipping boxes,400,12.50,5000.00
+PO-1002,2,Bubble wrap roll,100,22.00,2200.00
+PO-1002,3,Pallet stretch wrap,200,14.00,2800.00
+PO-1003,1,"Platform subscription, 12 months",12,700.00,8400.00
+PO-1003,2,Onboarding support,1,1200.00,1200.00
+PO-1004,1,"Pallet freight, UK to DE",24,310.00,7440.00
+PO-1004,2,Customs handling,6,145.00,870.00
+PO-1005,1,Campaign concept and design,1,6500.00,6500.00
+PO-1005,2,Social media assets pack,1,2400.00,2400.00
+PO-1005,3,Print-ready brochure layout,2,950.00,1900.00
+PO-1006,1,Height-adjustable desk,6,480.00,2880.00
+PO-1006,2,Task chair,6,220.00,1320.00
+PO-1006,3,Monitor arm,6,70.00,420.00
+PO-1007,1,Wireless keyboard and mouse set,25,48.00,1200.00
+PO-1007,2,27in monitor,10,230.00,2300.00
+PO-2041,1,Phase 1: discovery and design,1,12000.00,12000.00
+PO-2041,2,Phase 2: implementation,1,10000.00,10000.00
+PO-2041,3,Phase 3: training and handover,1,8000.00,8000.00
+PO-2042,1,Audit fieldwork,40,150.00,6000.00
+PO-2042,2,Findings report,1,1500.00,1500.00
+PO-3010,1,"Maintenance retainer, Acme Tower, July",1,6000.00,6000.00
+PO-3010,2,"Maintenance retainer, Acme Tower, August",1,6000.00,6000.00
+PO-3010,3,"Maintenance retainer, Acme Tower, September",1,6000.00,6000.00
+PO-3011,1,"Maintenance retainer, Lakeside Plaza, July",1,5500.00,5500.00
+PO-3011,2,"Maintenance retainer, Lakeside Plaza, August",1,5500.00,5500.00
+PO-3011,3,"Maintenance retainer, Lakeside Plaza, September",1,5500.00,5500.00
+PO-3012,1,Elevator inspection and certification,3,1400.00,4200.00
+PO-4005,1,Business laptop 14in,3,1850.00,5550.00
+PO-4005,2,USB-C dock,10,120.00,1200.00
+PO-4005,3,"Extended warranty, 3 years",3,200.00,600.00
+PO-4006,1,24-port managed switch,4,640.00,2560.00
+PO-5002,1,"Lunch buffet, per person",60,28.00,1680.00
+PO-5002,2,"Coffee service, per day",2,180.00,360.00
+PO-5002,3,Venue service fee,1,600.00,600.00
+PO-5003,1,Sandwich platters,12,85.00,1020.00
+PO-5003,2,Beverage package,1,420.00,420.00
+PO-6001,1,"Container drayage, port to DC",4,1100.00,4400.00
+PO-6001,2,Detention charges,1,1500.00,1500.00
+PO-6002,1,"Cross-dock handling, per pallet",120,18.00,2160.00
+PO-6002,2,"Storage, per pallet-week",80,9.50,760.00
+PO-7001,1,Site clearance,1,14500.00,14500.00
+PO-7001,2,Waste removal,1,3200.00,3200.00
+PO-7002,1,"Temp warehouse operative, per week",40,620.00,24800.00
+PO-8001,1,"Removal vehicle with crew, per day",5,980.00,4900.00
+PO-8001,2,Packing materials,1,640.00,640.00
+PO-8002,1,Security audit,1,4200.00,4200.00
+PO-8002,2,"Monitoring add-on, 12 months",12,150.00,1800.00
+PO-8003,1,Euro pallet,300,9.20,2760.00
+PO-8003,2,Racking beam set,8,175.00,1400.00
+PO-8003,3,Safety netting,4,220.00,880.00
+PO-8004,1,Roll-up banner,6,135.00,810.00
+PO-8005,1,"Canape selection, per person",80,22.50,1800.00
+PO-8005,2,Bar service,1,950.00,950.00

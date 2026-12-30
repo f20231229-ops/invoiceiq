@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "5d64ad0f8eac0bdca0666290270dd259669b3d8be93efe5ecd872e0d313a3bb3",
+ "provider": "openrouter",
+ "model": "openrouter/free",
+ "text": "{\"rationale\": \"The invoice was approved. Invoice RE-2026-0412 from Orion Cloud Services GmbH for 1,200.00 EUR matches PO-1003 exactly, with a difference of 0.00, and brings the billed amount to 5,400.00 against the PO total of 9,600.00 EUR. The vendor is approved, the bank account ending 5893 matches the vendor master, and the invoice date is 23 days old, within the 180-day limit.\"}"
+}

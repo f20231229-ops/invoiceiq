@@ -1,0 +1,129 @@
+{
+ "name": "E4_missing_number_and_total",
+ "folder": "edge",
+ "title": "E4 missing invoice number and total",
+ "blurb": "No invoice number, no total. Only a balance due note in the footer. The process asks, it does not guess.",
+ "pdf": "edge/E4_missing_number_and_total.pdf",
+ "scenario": "E4",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "0a33a5cbe9a4a7da3923cddcb90334ee8889a0226d7af7b2c6a1dbf11e007f7c",
+ "vendor_id": "V009",
+ "expected": {
+  "decision": "INFO_REQUESTED",
+  "reason_codes": [
+   "MISSING_FIELDS"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Tidewater Catering Co.",
+  "vendor_tax_id": "27-5530916",
+  "vendor_address": "22 Wharf Road, Baltimore, MD 21202",
+  "vendor_email_domain": "tidewater-catering.example",
+  "invoice_number": null,
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "currency": "USD",
+  "po_reference": "PO-5002",
+  "lines": [
+   {
+    "description": "Lunch buffet, per person",
+    "quantity": "60",
+    "unit_price": "28.00",
+    "amount": "1680.00",
+    "tax_rate": "0"
+   },
+   {
+    "description": "Coffee service, per day",
+    "quantity": "2",
+    "unit_price": "180.00",
+    "amount": "360.00",
+    "tax_rate": "0"
+   },
+   {
+    "description": "Venue service fee",
+    "quantity": "1",
+    "unit_price": "600.00",
+    "amount": "600.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "2640.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": null,
+  "bank": {
+   "iban": null,
+   "account_last4": "8270",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Tidewater Catering Co.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "27-5530916",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@tidewater-catering.example",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-01",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-31",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-5002",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2,640.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [
+   {
+    "field": "invoice_number",
+    "reason": "not present on the document"
+   },
+   {
+    "field": "total",
+    "reason": "no total printed; only a balance due note in the footer"
+   }
+  ],
+  "notes": "Balance due printed in footer: 2,640.00"
+ }
+}

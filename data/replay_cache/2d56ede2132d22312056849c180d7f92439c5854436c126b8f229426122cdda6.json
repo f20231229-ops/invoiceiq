@@ -1,0 +1,7 @@
+{
+ "task": "ping",
+ "file_hash": "check-vision",
+ "provider": "openrouter",
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\"invoice_number\": \"INV-7391\"}"
+}

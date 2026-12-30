@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "62b5751be668a250a90c7bef3cc1ee6efcd0530c09a0bf319bf87a9f74d46d08",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Invoice net 1,957.00 GBP vs expected 1,900.00 (the PO remaining balance): difference 57.00 (3.00%), above the automatic limit of 25.00 but within the review limit of 95.00.\"}"
+}

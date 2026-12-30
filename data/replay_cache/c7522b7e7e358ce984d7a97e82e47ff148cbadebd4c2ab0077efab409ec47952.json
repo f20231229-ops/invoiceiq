@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "cb7963432f290b3670e1ece5a2f1055c17d7bd5e554dd6c14f7ffe65ecd54cb4",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Brightline Office Supplies Inc.\",\"vendor_tax_id\":\"81-4402917\",\"vendor_address\":\"410 Harbor Way, Portland, OR 97201\",\"vendor_email_domain\":\"brightline-office.example\",\"invoice_number\":\"BL-21150\",\"invoice_date\":\"2027-02-15\",\"due_date\":\"2027-03-17\",\"currency\":\"USD\",\"po_reference\":\"PO-1006\",\"lines\":[{\"description\":\"Monitor arm\",\"quantity\":6,\"unit_price\":70.0,\"amount\":420.0,\"tax_rate\":0.08}],\"subtotal\":420.0,\"tax_amount\":33.6,\"tax_inclusive\":false,\"total\":453.6,\"bank\":{\"iban\":null,\"account_last4\":\"5168\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1,\"page\":1,\"text_span\":\"Brightline Office Supplies Inc.\"},\"invoice_number\":{\"confidence\":1,\"page\":1,\"text_span\":\"BL-21150\"},\"invoice_date\":{\"confidence\":1,\"page\":1,\"text_span\":\"2027-02-15\"},\"total\":{\"confidence\":1,\"page\":1,\"text_span\":\"453.60\"},\"po_reference\":{\"confidence\":1,\"page\":1,\"text_span\":\"PO-1006\"},\"currency\":{\"confidence\":1,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[],\"notes\":null}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "cb7963432f290b3670e1ece5a2f1055c17d7bd5e554dd6c14f7ffe65ecd54cb4",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Invoice date 2027-02-15 is 51 days in the future (today is 2026-12-26).\"}"
+}

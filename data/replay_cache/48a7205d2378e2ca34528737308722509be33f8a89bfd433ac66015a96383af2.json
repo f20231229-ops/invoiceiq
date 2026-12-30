@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "3f783f7e2959a07fee8a084955aa5f8dbff5392776f45defafac70e413edfaf8",
+ "provider": "openrouter",
+ "model": "particle-ai/particle-1:free",
+ "text": "{\"rationale\": \"This invoice needs review. It looks like a resubmission of INV-1042: same vendor, same total 7,938.00, 4 days apart, and the invoice number is 1 edit from INV-1042. Also, billed so far 7,350.00 plus this invoice 7,350.00 = 14,700.00, which is above the PO total of 7,350.00 USD with 0.00 remaining.\"}"
+}

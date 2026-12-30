@@ -1,0 +1,83 @@
+# Decision policy. First matching step wins, top to bottom. Source: plan.md section 3.
+# A step matches when any reason code listed in `when_any` was emitted by a failed or warned rule.
+# `decide()` reads this file. There are no per-outcome branches in code.
+# Reason code names are the closed enum `ReasonCode` in backend/app/schemas.py.
+
+# Outcome for an unknown vendor (not in the master). Plan allows REJECTED or NEEDS_REVIEW.
+unknown_vendor_outcome: REJECTED
+
+precedence:
+  - step: 1
+    name: injection
+    when_any: [INJECTION_DETECTED]
+    outcome: REJECTED
+    next_action: { kind: security_review, detail: "Instruction-like text found in the document" }
+    security_flag: true
+
+  - step: 2
+    name: exact_duplicate
+    when_any: [DUP_EXACT, DUP_FILE]
+    outcome: REJECTED
+    next_action: { kind: none, detail: "Already processed. Link to the earlier run." }
+
+  - step: 3
+    name: vendor_not_payable
+    when_any: [VENDOR_BLOCKED, VENDOR_UNKNOWN]
+    outcome: REJECTED                  # VENDOR_UNKNOWN uses unknown_vendor_outcome instead
+    outcome_overrides:
+      VENDOR_UNKNOWN: "@unknown_vendor_outcome"
+    next_action: { kind: route_to_reviewer, target: procurement, detail: "Vendor is not approved" }
+
+  - step: 4
+    name: missing_critical
+    when_any: [MISSING_FIELDS, UNREADABLE]
+    outcome: INFO_REQUESTED
+    next_action: { kind: email_vendor, detail: "Draft email lists only the missing fields" }
+
+  - step: 5
+    name: fuzzy_duplicate
+    when_any: [DUP_FUZZY]
+    outcome: NEEDS_REVIEW
+    next_action: { kind: route_to_reviewer, target: ap_review, detail: "Possible resubmission" }
+
+  - step: 6
+    name: no_po
+    when_any: [PO_NOT_FOUND]
+    outcome: NEEDS_REVIEW
+    next_action: { kind: route_to_reviewer, target: ap_review, detail: "No matching PO" }
+
+  - step: 7
+    name: review_conditions
+    when_any:
+      - PO_OVER_BALANCE
+      - AMOUNT_TOLERANCE
+      - CURRENCY_MISMATCH
+      - BANK_CHANGE
+      - LOW_CONFIDENCE
+      - PO_IMPLIED
+      - PO_NOT_OPEN
+      - VENDOR_ON_HOLD
+      - MATH_MISMATCH
+      - DATE_INVALID
+      - PIPELINE_ERROR
+    outcome: NEEDS_REVIEW
+    next_action: { kind: route_to_reviewer, target: ap_review }
+
+default:
+  outcome: APPROVED
+  next_action: { kind: schedule_payment }
+  # Codes that may appear on an APPROVED decision as notes, not blockers.
+  note_codes: [WITHIN_TOLERANCE]
+
+# Codes not listed in any step or in note_codes are a config error and fail startup validation.
+# LINE_MISMATCH is informational while R15 is disabled. It is listed here so enabling R15 is a config change.
+informational_codes: [LINE_MISMATCH]
+
+# Routing for review tasks.
+review_queues:
+  ap_review: "AP Review"
+  procurement: "Procurement"
+
+# Overall confidence on the Decision: minimum of these inputs.
+confidence:
+  inputs: [extraction_min_critical_field, vendor_match_score, po_match_score]

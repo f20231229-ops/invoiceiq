@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "05d1b3f8700ef3cc6911d5b47ee0b5d4f8806727748f4ecaa5905570990f94fb",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Fernwood Temp Staffing Inc.\",\"vendor_tax_id\":\"74-3318295\",\"vendor_address\":\"310 Elm Court, Nashville, TN 37201\",\"vendor_email_domain\":\"fernwood-staffing.example\",\"invoice_number\":\"FT-4190\",\"invoice_date\":\"2026-11-28\",\"due_date\":\"2026-12-28\",\"currency\":\"USD\",\"po_reference\":\"PO-7002\",\"lines\":[{\"description\":\"Temp warehouse operative, per week\",\"quantity\":4.0,\"unit_price\":620.0,\"amount\":2480.0,\"tax_rate\":0.0}],\"subtotal\":2480.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":2480.0,\"bank\":{\"iban\":null,\"account_last4\":\"0933\",\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Fernwood Temp Staffing Inc.\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"FT-4190\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-11-28\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2,480.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-7002\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[],\"notes\":null}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "7f6db33f694e0a830b8bbe4d9e1a682826f10aaa3a2276db5a1187000edd0d60",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. No PO number on the invoice. Best candidate PO-3010 scored 1.00, 0.10 ahead of the next; runner-up PO-3011 scored 0.90. Needs a person to confirm (minimum score 0.85, minimum lead 0.15).\"}"
+}

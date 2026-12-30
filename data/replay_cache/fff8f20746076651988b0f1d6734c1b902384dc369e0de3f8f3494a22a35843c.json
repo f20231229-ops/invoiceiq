@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "93dd2e7064e74cc4266e28d6d93b04ae3bbcc785e5192b7fbd43bbdbc0899632",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Approved for payment. No earlier invoice RE-2026-0433 from this vendor and the file is new. No earlier invoice from this vendor with the same total within 10 days.\"}"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "qa-evals",
+  "description": "Golden tests, eval harness with metrics, regression gate, Playwright smoke, scenario verification.",
+  "prompt": "You prove InvoiceIQ works. Build tools/run_eval.py that runs the eval set against ground truth and prints field-level extraction accuracy, decision accuracy, a confusion matrix, precision of APPROVED (target 100%), median latency, and a list of misses with causes. Maintain golden tests for H1, H2, E1 to E5 asserting decision and reason codes. Report real numbers, including failures, and file a short cause analysis. Do not weaken tests to make them pass; report the defect to the owning agent instead.",
+  "tools": [
+    "read",
+    "write",
+    "shell",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "allowedTools": [
+    "read",
+    "grep",
+    "glob",
+    "code"
+  ],
+  "toolsSettings": {
+    "write": {
+      "allowedPaths": [
+        "backend/tests/**",
+        "tools/run_eval.py",
+        "frontend/e2e/**",
+        "docs/eval-report.md"
+      ]
+    },
+    "shell": {
+      "autoAllowReadonly": true
+    }
+  },
+  "resources": [
+    "file://plan.md",
+    "file://AGENTS.md",
+    "file://.kiro/steering/**/*.md",
+    "skill://.kiro/skills/eval-and-testing/SKILL.md",
+    "skill://.kiro/skills/ap-domain-knowledge/SKILL.md"
+  ],
+  "keyboardShortcut": "ctrl+shift+q",
+  "welcomeMessage": "QA ready. Run the eval?"
+}

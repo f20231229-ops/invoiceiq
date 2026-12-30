@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "6f78ba0660ff8305758175fd197f3eefdb38f65a83d0803b7d22c528f142157b",
+ "provider": "openrouter",
+ "model": "gemini-flash-lite-latest",
+ "text": "{\"vendor_name\":\"Lumen Marketing Studio Ltd\",\"vendor_tax_id\":\"GB603118274\",\"vendor_address\":\"14 Mill Lane, Manchester M1 4BT\",\"vendor_email_domain\":\"lumen-studio.example\",\"invoice_number\":\"LM-0112\",\"invoice_date\":\"2026-12-02\",\"due_date\":\"2027-01-01\",\"currency\":\"GBP\",\"po_reference\":\"PO-1005\",\"lines\":[{\"description\":\"Social media assets pack\",\"quantity\":1.0,\"unit_price\":2400.00,\"amount\":2400.00,\"tax_rate\":0.20}],\"subtotal\":2400.00,\"tax_amount\":480.00,\"tax_inclusive\":false,\"total\":2880.00,\"bank\":{\"iban\":\"GB00TEST58907496483913\",\"account_last4\":null,\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Lumen Marketing Studio Ltd\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"LM-0112\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"02/12/2026\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2,880.00\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-1005\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"GBP\"}},\"missing_fields\":[],\"notes\":null}"
+}

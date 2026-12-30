@@ -1,0 +1,113 @@
+{
+ "name": "X04_unknown_vendor",
+ "folder": "eval",
+ "title": "Unknown vendor",
+ "blurb": "Vendor is not in the master and there is no PO.",
+ "pdf": "eval/X04_unknown_vendor.pdf",
+ "scenario": "X04",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "4f51d6a536a7f17f5762c687a9ade5fb594ab3ea12e0e5897d33a1a20f380852",
+ "vendor_id": null,
+ "expected": {
+  "decision": "REJECTED",
+  "reason_codes": [
+   "PO_NOT_FOUND",
+   "VENDOR_UNKNOWN"
+  ]
+ },
+ "extraction": {
+  "vendor_name": "Zenith Widgets Ltd",
+  "vendor_tax_id": "GB555100200",
+  "vendor_address": "5 Unknown Row, Nowhere 00000",
+  "vendor_email_domain": "zenith-widgets.example",
+  "invoice_number": "ZW-0091",
+  "invoice_date": "2026-12-04",
+  "due_date": "2027-01-03",
+  "currency": "USD",
+  "po_reference": null,
+  "lines": [
+   {
+    "description": "Widget assortment",
+    "quantity": "50",
+    "unit_price": "21.00",
+    "amount": "1050.00",
+    "tax_rate": "0"
+   }
+  ],
+  "subtotal": "1050.00",
+  "tax_amount": "0.00",
+  "tax_inclusive": false,
+  "total": "1050.00",
+  "bank": {
+   "iban": null,
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Zenith Widgets Ltd",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "GB555100200",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@zenith-widgets.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "ZW-0091",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2026-12-04",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "2027-01-03",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "1,050.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "0.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "1,050.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

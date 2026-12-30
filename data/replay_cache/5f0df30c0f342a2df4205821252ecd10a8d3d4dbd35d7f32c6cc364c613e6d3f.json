@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "de1ac03027ad4d9024c2cf5dfc1a04ff905e4cdcdc49621b7c39c7010e8557f3",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Invoice net 1,512.00 EUR vs expected 1,400.00 (the matching PO line(s): Racking beam set): difference 112.00 (8.00%), above the review limit of 70.00.\"}"
+}

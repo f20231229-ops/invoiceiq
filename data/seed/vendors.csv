@@ -1,0 +1,13 @@
+id,name,tax_id,country,status,email_domain,bank_iban,bank_last4,tolerance_override
+V001,Brightline Office Supplies Inc.,81-4402917,US,approved,brightline-office.example,,5168,
+V002,Summit Building Maintenance Inc.,52-7731048,US,approved,summitbm.example,,7954,
+V003,Kestrel Logistics Ltd,GB482910336,GB,approved,kestrel-logistics.example,GB00TEST86690601047805,7805,
+V004,Orion Cloud Services GmbH,DE318274650,DE,approved,orion-cloud.example,DE00963388573085595893,5893,auto_pct:0.02
+V005,Pacifica Industrial Supply S.A.,ESB48201937,ES,approved,pacifica-supply.example,ES0030251596884135371695,1695,
+V006,Redwood Consulting Group LLC,47-2095581,US,approved,redwoodcg.example,,4384,
+V007,Lumen Marketing Studio Ltd,GB603118274,GB,approved,lumen-studio.example,GB00TEST58907496483913,3913,
+V008,Cobalt IT Hardware Inc.,36-9184472,US,approved,cobalt-hw.example,,6749,
+V009,Tidewater Catering Co.,27-5530916,US,approved,tidewater-catering.example,,8270,
+V010,Quantum Freight Partners Ltd,GB719356048,GB,approved,quantum-freight.example,GB00TEST28114898765094,5094,
+V011,Greystone Demolition Co.,63-1120487,US,blocked,greystone-demo.example,,9875,
+V012,Fernwood Temp Staffing Inc.,74-3318295,US,on_hold,fernwood-staffing.example,,0933,

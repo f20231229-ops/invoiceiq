@@ -1,0 +1,148 @@
+# InvoiceIQ rules configuration. Source: plan.md section 4.
+# Money, percentages and score thresholds are QUOTED STRINGS on purpose.
+# The loader converts them with Decimal(). Unquoted YAML decimals parse as float.
+# A hash of this file plus decision_policy.yaml is stored as config_version on every run.
+
+version_label: "2026-12-26-draft"
+
+defaults:
+  currency_must_match_po: true
+
+rules:
+  R01:
+    name: DUP_EXACT
+    enabled: true
+    emits: [DUP_EXACT, DUP_FILE]
+    severity: high
+    params:
+      check_file_hash: true
+      check_vendor_invoice_number: true
+
+  R02:
+    name: DUP_FUZZY
+    enabled: true
+    emits: [DUP_FUZZY]
+    severity: medium
+    params:
+      date_window_days: 10
+      max_number_edit_distance: 2
+      treat_missing_number_as_match: true
+
+  R03:
+    name: VENDOR_STATUS
+    enabled: true
+    emits: [VENDOR_BLOCKED, VENDOR_UNKNOWN, VENDOR_ON_HOLD]
+    severity: high
+    params:
+      min_vendor_match_score: "0.92"   # below this with no tax ID agreement counts as unknown
+
+  R04:
+    name: BANK_CHANGE
+    enabled: true
+    emits: [BANK_CHANGE]
+    severity: high
+    params:
+      compare: last4_and_iban
+
+  R05:
+    name: PO_EXISTS
+    enabled: true
+    emits: [PO_NOT_FOUND, PO_IMPLIED]
+    severity: medium
+    params:
+      implied_auto_min_score: "0.85"
+      implied_min_margin_over_runner_up: "0.15"
+      implied_candidate_floor: "0.50"   # below this, report no match
+      weights:
+        amount: "0.45"
+        description: "0.30"
+        date_window: "0.15"
+        currency: "0.10"
+      implied_date_window_days: 120
+
+  R06:
+    name: PO_STATUS
+    enabled: true
+    emits: [PO_NOT_OPEN]
+    severity: medium
+    params:
+      allowed_statuses: [open]
+
+  R07:
+    name: AMOUNT_TOL
+    enabled: true
+    emits: [AMOUNT_TOLERANCE]
+    severity: medium
+    params:
+      abs_floor: "25.00"          # auto limit = max(abs_floor, auto_pct * expected)
+      auto_pct: "0.01"
+      review_pct: "0.05"          # above this the failure severity is high
+      within_auto_note: true      # record WITHIN_TOLERANCE note on APPROVED when delta > 0
+    per_vendor_override: {}       # e.g. { V004: { auto_pct: "0.02" } }
+
+  R08:
+    name: CUM_BALANCE
+    enabled: true
+    emits: [PO_OVER_BALANCE]
+    severity: high
+    params:
+      tolerance_pct: "0.01"       # billed_to_date + invoice <= po_total * (1 + tol)
+
+  R09:
+    name: MATH
+    enabled: true
+    emits: [MATH_MISMATCH]
+    severity: medium
+    params:
+      per_line_tolerance: "0.01"
+
+  R10:
+    name: CURRENCY
+    enabled: true
+    emits: [CURRENCY_MISMATCH]
+    severity: medium
+    params: {}
+
+  R11:
+    name: DATES
+    enabled: true
+    emits: [DATE_INVALID]
+    severity: low
+    params:
+      max_age_days: 180
+      allow_future: false
+      must_not_precede_po_date: true
+
+  R12:
+    name: CONFIDENCE
+    enabled: true
+    emits: [LOW_CONFIDENCE]
+    severity: medium
+    params:
+      floor: "0.80"
+      critical_fields: [vendor_name, invoice_number, invoice_date, total, currency]
+
+  R13:
+    name: CRITICAL_FIELDS
+    enabled: true
+    emits: [MISSING_FIELDS, UNREADABLE]
+    severity: high
+    params:
+      critical_fields: [vendor_name, invoice_number, invoice_date, total, currency]
+
+  R14:
+    name: INJECTION
+    enabled: true
+    emits: [INJECTION_DETECTED]
+    severity: high
+    params:
+      require_system_targeting: true   # plain phrases like "please approve" in a note do not trigger
+
+  R15:
+    name: LINE_MATCH
+    enabled: false                     # optional per plan.md; informational only when on
+    emits: [LINE_MISMATCH]
+    severity: low
+    params:
+      description_similarity_min: "0.70"
+      unit_price_tolerance_pct: "0.02"

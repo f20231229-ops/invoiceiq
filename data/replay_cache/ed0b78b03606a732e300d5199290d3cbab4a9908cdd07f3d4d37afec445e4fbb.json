@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "45c86d00126e100ce6cdbd7bbd374c7eee0fea0c3924f658b50c88b9c68e15c7",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. PO-3012 is closed, not open. Billed so far 4,200.00 plus this invoice 1,400.00 = 5,600.00, above the PO total of 4,200.00 USD, and nothing is left on the PO (remaining 0.00).\"}"
+}

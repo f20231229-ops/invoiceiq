@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "d4e9ac0eb56f64ee508316c58e4b39e4aa8c3b19875aa30104c0cd6d52423950",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Invoice date 2026-03-01 is 300 days old, older than the 180-day limit.\"}"
+}

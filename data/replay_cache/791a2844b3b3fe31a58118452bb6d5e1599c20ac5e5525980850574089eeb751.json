@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "bbf9f26064a7dd10de9ec469de672173d6936fb86748b75e785463901c302138",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Bank account ending 9999 on the invoice is not on file for Kestrel Logistics Ltd (on file: ending 7805).\"}"
+}

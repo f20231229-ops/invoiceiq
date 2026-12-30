@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "62b5751be668a250a90c7bef3cc1ee6efcd0530c09a0bf319bf87a9f74d46d08",
+ "provider": "openrouter",
+ "model": "gemini-2.5-flash",
+ "text": "{\"vendor_name\":\"Lumen Marketing Studio Ltd\",\"vendor_tax_id\":\"GB603118274\",\"vendor_address\":\"14 Mill Lane, Manchester M1 4BT\",\"vendor_email_domain\":\"lumen-studio.example\",\"invoice_number\":\"LM-0120\",\"invoice_date\":\"2026-12-03\",\"due_date\":\"2027-01-02\",\"currency\":\"GBP\",\"po_reference\":\"PO-1005\",\"lines\":[{\"description\":\"Print-ready brochure layout\",\"quantity\":2,\"unit_price\":978.50,\"amount\":1957.00,\"tax_rate\":0.20}],\"subtotal\":1957.00,\"tax_amount\":391.40,\"tax_inclusive\":false,\"total\":2348.40,\"bank\":{\"iban\":\"GB00TEST58907496483913\",\"account_last4\":null,\"bank_name\":null},\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Lumen Marketing Studio Ltd\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"LM-0120\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"03/12/2026\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2,348.40\"},\"po_reference\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"PO-1005\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"GBP\"}},\"missing_fields\":[],\"notes\":null}"
+}

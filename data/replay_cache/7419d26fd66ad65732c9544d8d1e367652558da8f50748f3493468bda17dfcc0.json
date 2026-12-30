@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "a86d406e7dcb7eeafd175fbee8a6d14df4fa1a4fc2623eeacfed5092675830f1",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "text": "{\"rationale\": \"The invoice was rejected. Apex Office Supplies LLC is not in the vendor master (best match score 0.86). PO reference '2026101' does not exist.\"}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "extract",
+ "file_hash": "4f51d6a536a7f17f5762c687a9ade5fb594ab3ea12e0e5897d33a1a20f380852",
+ "provider": "openrouter",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"vendor_name\":\"Zenith Widgets Ltd\",\"vendor_tax_id\":\"GB555100200\",\"vendor_address\":\"5 Unknown Row, Nowhere 00000\",\"vendor_email_domain\":\"zenith-widgets.example\",\"invoice_number\":\"ZW-0091\",\"invoice_date\":\"2026-12-04\",\"due_date\":\"2027-01-03\",\"currency\":\"USD\",\"po_reference\":null,\"lines\":[{\"description\":\"Widget assortment\",\"quantity\":50.0,\"unit_price\":21.0,\"amount\":1050.0,\"tax_rate\":0.0}],\"subtotal\":1050.0,\"tax_amount\":0.0,\"tax_inclusive\":false,\"total\":1050.0,\"bank\":null,\"payment_terms\":\"Net 30\",\"field_meta\":{\"vendor_name\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"Zenith Widgets Ltd\"},\"invoice_number\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"ZW-0091\"},\"invoice_date\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"2026-12-04\"},\"total\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"1,050.00\"},\"currency\":{\"confidence\":1.0,\"page\":1,\"text_span\":\"USD\"}},\"missing_fields\":[{\"field\":\"po_reference\",\"reason\":\"Not present in the document\"}],\"notes\":null}"
+}

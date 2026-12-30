@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "b2e4367dccc0f4df14d596c0758fd55081a7c88bc5a61df959454dab0eff5085",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. PO reference '9999' does not exist.\"}"
+}

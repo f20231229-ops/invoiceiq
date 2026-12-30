@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "7f6db33f694e0a830b8bbe4d9e1a682826f10aaa3a2276db5a1187000edd0d60",
+ "provider": "openrouter",
+ "model": "particle-ai/particle-1:free",
+ "text": "{\"rationale\": \"This invoice needs review because it has no PO number on it. The best candidate is PO-3010, which scored 1.00 and is 0.10 ahead of the next candidate, PO-3011, at 0.90. A person needs to confirm the match because the minimum score is 0.85 and the minimum lead is 0.15. All other checks passed, including the approved vendor, matching bank account, and the 18,000.00 USD amount.\"}"
+}

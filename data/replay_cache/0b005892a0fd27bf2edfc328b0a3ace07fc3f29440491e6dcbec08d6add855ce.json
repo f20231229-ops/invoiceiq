@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "f9db2b9566a09eb92ba9a12bc2b522d785f9a296883a100621edd9eba2c5bbce",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Needs a human review. Low reading confidence: currency 0.78, invoice date 0.78, invoice number 0.58, total 0.78, vendor name 0.78 (minimum 0.80).\"}"
+}

@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "5fa666a8541a5a1ace7a4ef1af8e71ca81cd0e0419097f92cb72500214cbc3aa",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Rejected, do not pay. Invoice BL-20817 from Brightline Office Supplies Inc. was already processed (2026-08-14).\"}"
+}

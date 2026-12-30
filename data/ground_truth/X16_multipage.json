@@ -1,0 +1,123 @@
+{
+ "name": "X16_multipage",
+ "folder": "eval",
+ "title": "Two-page invoice",
+ "blurb": "Totals on page 2.",
+ "pdf": "eval/X16_multipage.pdf",
+ "scenario": "X16",
+ "scanned": false,
+ "pages": 2,
+ "file_sha256": "e3964e7874a791296a3619c624ea5fdb6e535e00ace2f40d5219f92a4a76545e",
+ "vendor_id": "V008",
+ "expected": {
+  "decision": "APPROVED",
+  "reason_codes": []
+ },
+ "extraction": {
+  "vendor_name": "Cobalt IT Hardware Inc.",
+  "vendor_tax_id": "36-9184472",
+  "vendor_address": "905 Technology Drive, Austin, TX 78701",
+  "vendor_email_domain": "cobalt-hw.example",
+  "invoice_number": "INV-1301",
+  "invoice_date": "2026-12-04",
+  "due_date": "2027-01-03",
+  "currency": "USD",
+  "po_reference": "PO-1007",
+  "lines": [
+   {
+    "description": "Wireless keyboard and mouse set",
+    "quantity": "25",
+    "unit_price": "48.00",
+    "amount": "1200.00",
+    "tax_rate": "0.08"
+   },
+   {
+    "description": "27in monitor",
+    "quantity": "10",
+    "unit_price": "230.00",
+    "amount": "2300.00",
+    "tax_rate": "0.08"
+   }
+  ],
+  "subtotal": "3500.00",
+  "tax_amount": "280.00",
+  "tax_inclusive": false,
+  "total": "3780.00",
+  "bank": {
+   "iban": null,
+   "account_last4": "6749",
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Cobalt IT Hardware Inc.",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "36-9184472",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@cobalt-hw.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "INV-1301",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Dec 4, 2026",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Jan 3, 2027",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-1007",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 2,
+    "text_span": "USD",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 2,
+    "text_span": "3,500.00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 2,
+    "text_span": "280.00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 2,
+    "text_span": "3,780.00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

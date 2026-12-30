@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "093d05c3c951594ac89f075aa4f9364c3c1a4c154caa0b3a4218c0b4f7a1190d",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Approved for payment. No earlier invoice PF-1214 from this vendor and the file is new. No earlier invoice from this vendor with the same total within 10 days.\"}"
+}

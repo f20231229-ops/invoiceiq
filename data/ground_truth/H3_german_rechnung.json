@@ -1,0 +1,116 @@
+{
+ "name": "H3_german_rechnung",
+ "folder": "happy",
+ "title": "H3 German invoice (Rechnung)",
+ "blurb": "German labels and number format, VAT separate, matches one PO line.",
+ "pdf": "happy/H3_german_rechnung.pdf",
+ "scenario": "H3",
+ "scanned": false,
+ "pages": 1,
+ "file_sha256": "5d64ad0f8eac0bdca0666290270dd259669b3d8be93efe5ecd872e0d313a3bb3",
+ "vendor_id": "V004",
+ "expected": {
+  "decision": "APPROVED",
+  "reason_codes": []
+ },
+ "extraction": {
+  "vendor_name": "Orion Cloud Services GmbH",
+  "vendor_tax_id": "DE318274650",
+  "vendor_address": "Lindenallee 17, 80331 München",
+  "vendor_email_domain": "orion-cloud.example",
+  "invoice_number": "RE-2026-0412",
+  "invoice_date": "2026-12-03",
+  "due_date": "2027-01-02",
+  "currency": "EUR",
+  "po_reference": "PO-1003",
+  "lines": [
+   {
+    "description": "Onboarding support",
+    "quantity": "1",
+    "unit_price": "1200.00",
+    "amount": "1200.00",
+    "tax_rate": "0.19"
+   }
+  ],
+  "subtotal": "1200.00",
+  "tax_amount": "228.00",
+  "tax_inclusive": false,
+  "total": "1428.00",
+  "bank": {
+   "iban": "DE00963388573085595893",
+   "account_last4": null,
+   "bank_name": null
+  },
+  "payment_terms": "Net 30",
+  "field_meta": {
+   "vendor_name": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "Orion Cloud Services GmbH",
+    "source": "text"
+   },
+   "vendor_tax_id": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "DE318274650",
+    "source": "text"
+   },
+   "vendor_email_domain": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "billing@orion-cloud.example",
+    "source": "text"
+   },
+   "invoice_number": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "RE-2026-0412",
+    "source": "text"
+   },
+   "invoice_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "03/12/2026",
+    "source": "text"
+   },
+   "due_date": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "02/01/2027",
+    "source": "text"
+   },
+   "po_reference": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "PO-1003",
+    "source": "text"
+   },
+   "currency": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "EUR",
+    "source": "text"
+   },
+   "subtotal": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "1.200,00",
+    "source": "text"
+   },
+   "tax_amount": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "228,00",
+    "source": "text"
+   },
+   "total": {
+    "confidence": 0.97,
+    "page": 1,
+    "text_span": "1.428,00",
+    "source": "text"
+   }
+  },
+  "missing_fields": [],
+  "notes": null
+ }
+}

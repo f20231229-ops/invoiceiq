@@ -1,0 +1,7 @@
+{
+ "task": "email",
+ "file_hash": "b4fe1d34d9a69da46ca2c5c0d89cb0d39257c206022292fe418398e526018320",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"subject\": \"Invoice TC-2290 needs more information\", \"body\": \"Hello,\\n\\nWe received your invoice but cannot process it yet. Please send the following:\\n- Invoice date\\n\\nThank you,\\nAccounts Payable\"}"
+}

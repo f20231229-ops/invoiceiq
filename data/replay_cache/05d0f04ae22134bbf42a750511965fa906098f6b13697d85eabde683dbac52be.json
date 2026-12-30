@@ -1,0 +1,7 @@
+{
+ "task": "explain",
+ "file_hash": "c992d65de8e2ca9ed3e42776c0578d3123ce6d29507ec560b5251386077aff39",
+ "provider": "fake",
+ "model": "fake-1",
+ "text": "{\"rationale\": \"Approved for payment. No earlier invoice KL-5602 from this vendor and the file is new. No earlier invoice from this vendor with the same total within 10 days.\"}"
+}
