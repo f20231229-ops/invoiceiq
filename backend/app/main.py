@@ -77,7 +77,7 @@ def health(s: Session = Depends(get_session)) -> dict:
             "access": {"passphrase_required": access.required()},
             "limits": {"max_upload_mb": st.max_upload_mb, "max_pages": st.max_pages},
             "as_of_date": today(st).isoformat(), "config_version": load_config().version,
-            "runs": len(s.exec(select(Run.id)).all())}
+            "runs": int(s.exec(select(__import__("sqlalchemy").func.count()).select_from(Run)).one())}
 
 
 # ------------------------------------------------------------------ samples
@@ -212,29 +212,36 @@ def _event(e: RunEventRow) -> dict:
 
 @app.get("/api/runs/{run_id}/events")
 async def run_events(run_id: str, after: int = -1) -> StreamingResponse:
-    with Session(engine) as s:
-        if s.get(Run, run_id) is None:
-            raise HTTPException(404, "Run not found")
+    def _exists() -> bool:
+        with Session(engine) as s:
+            return s.get(Run, run_id) is not None
+
+    if not await asyncio.to_thread(_exists):
+        raise HTTPException(404, "Run not found")
+
+    def _poll(last_seq: int) -> tuple[list[tuple[int, dict]], bool]:
+        with Session(engine) as s:
+            rows = s.exec(select(RunEventRow).where(RunEventRow.run_id == run_id, RunEventRow.seq > last_seq)
+                          .order_by(RunEventRow.seq)).all()  # type: ignore[arg-type]
+            run = s.get(Run, run_id)
+            done = run is not None and run.status in ("completed", "errored")
+            return [(e.seq, _event(e)) for e in rows], done
 
     async def gen() -> AsyncIterator[str]:
         last = after
         idle = 0
         while True:
-            with Session(engine) as s:
-                rows = s.exec(select(RunEventRow).where(RunEventRow.run_id == run_id, RunEventRow.seq > last)
-                              .order_by(RunEventRow.seq)).all()  # type: ignore[arg-type]
-                run = s.get(Run, run_id)
-                done = run is not None and run.status in ("completed", "errored")
-            for e in rows:
-                last = e.seq
-                yield f"id: {e.seq}\nevent: stage\ndata: {json.dumps(_event(e))}\n\n"
+            rows, done = await asyncio.to_thread(_poll, last)
+            for seq, payload in rows:
+                last = seq
+                yield f"id: {seq}\nevent: stage\ndata: {json.dumps(payload)}\n\n"
             if done and not rows:
                 yield "event: end\ndata: {}\n\n"
                 return
             idle = 0 if rows else idle + 1
-            if idle > 2400:  # 10 minutes
+            if idle > 1800:  # ~10 minutes
                 return
-            await asyncio.sleep(0.25)
+            await asyncio.sleep(0.35)
 
     return StreamingResponse(gen(), media_type="text/event-stream",
                              headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})

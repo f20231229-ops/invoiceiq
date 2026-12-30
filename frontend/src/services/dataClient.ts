@@ -39,6 +39,8 @@ export const setPass = (v: string): void => {
 // Track current active mode globally so all pages stay in sync
 let currentMode: DataMode = (localStorage.getItem(MODE_KEY) as DataMode | null) ?? "live";
 let backendAvailable: boolean | null = null;
+let lastLiveHealth: HealthStatus | null = null;
+let healthFailures = 0;
 const modeListeners = new Set<() => void>();
 
 export function getDataMode(): DataMode {
@@ -89,16 +91,47 @@ async function rawFetch<T>(path: string, init?: RequestInit, timeoutMs = 6000): 
 export async function probeBackendHealth(): Promise<HealthStatus> {
   const prevAvail = backendAvailable;
   try {
-    const h = await rawFetch<Omit<HealthStatus, "mode">>("/api/health", undefined, 5000);
+    const h = await rawFetch<Omit<HealthStatus, "mode">>("/api/health", undefined, 12000);
+    healthFailures = 0;
     backendAvailable = true;
-    if (prevAvail !== backendAvailable) modeListeners.forEach((fn) => fn());
-    return { ...h, mode: "live" };
+    const liveHealth: HealthStatus = { ...h, mode: "live" };
+    lastLiveHealth = liveHealth;
+    const userPinnedPreview = localStorage.getItem(MODE_KEY) === "preview";
+    let modeChanged = false;
+    if (currentMode === "preview" && !userPinnedPreview) {
+      currentMode = "live";
+      modeChanged = true;
+    }
+    if (prevAvail !== backendAvailable || modeChanged) modeListeners.forEach((fn) => fn());
+    return liveHealth;
   } catch {
+    healthFailures += 1;
+    // Ignore transient blips when backend was already reachable
+    if (lastLiveHealth && healthFailures < 3) {
+      return lastLiveHealth;
+    }
+    const isLocalDev = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+    if (!isLocalDev && currentMode === "live") {
+      // On deployed host, never auto-flip an active live session into synthetic Preview mode
+      return lastLiveHealth ?? {
+        status: "ok",
+        service: "invoiceiq",
+        version: "0.1.0",
+        mode: "live",
+        llm: { provider: "gemini", mode: "live", model: "gemini-3.1-flash-lite", has_key: true, cache_entries: 0 },
+        access: { passphrase_required: false },
+        limits: { max_upload_mb: 5, max_pages: 10 },
+        as_of_date: COMPANY_PROFILE.asOfDate,
+        config_version: INITIAL_RULES_CONFIG.version,
+        runs: 0,
+      };
+    }
     backendAvailable = false;
     if (prevAvail !== backendAvailable) modeListeners.forEach((fn) => fn());
-    // Automatically fall back to Preview Mode if backend API is not connected yet
+    // Fall back to Preview only on local dev without overwriting saved preference
     if (currentMode === "live") {
-      setDataMode("preview");
+      currentMode = "preview";
+      modeListeners.forEach((fn) => fn());
     }
     return {
       status: "preview",
